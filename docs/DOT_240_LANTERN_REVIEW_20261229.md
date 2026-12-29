@@ -29,3 +29,8 @@
 - P0 实体合宙核心板/DFPlayer及所有模块线序、插针焊接高度/镜像，端面摩擦轮直径、轴向预紧、6805实际固定结构、中心柱与环间隙、机座与触摸副板定位；当前中心环孔是27mm候选，电机托架与灯柱/触摸板尚需实物安装孔/传感电极验证。禁把名义尺寸当闭环。
 - P0 6×2榫、1.80×6.15槽及Φ1.0清角、工艺桥和少量手工边角修整需实际1:1打印/厚度/板厂刀具和试拼公差验收；镂空纤细筋、承载、环刚性及高速旋转/防脱/卡死风险需实体确认。没有实测转动、投影、触摸和声音，也未验证机械干涉。
 - P0 2.51mm主干已达到候选名义宽度，低端电机路径局部1.999mm仍需额定/堵转峰值、实际压降和温升验证；软启动限流模块、USB-C实际电流宣告/并供隔离未实测。无真实厂商计价及券面、实际参赛审核。禁止投板、不要用PDF当制造图；不导出Gerber、不消耗券。请先锁定实体模块和机械样件再继续制造工程。
+
+## 21:16 CouponGuard 工艺检查（真实新原生板，未放行）
+
+CouponGuard v0.42 ef30ff18a8f169d80849a5cb5a0245ae8256b6a8，实际读取新版 PCB1.epcb2（SHA256 AC8921553AF410A4862B32897420E8C89EF02188BB637E97D9958FC10A04ACEB）。按 2层/黑油/OSP/1.6mm 计划参数，选择 --coupon jiepei240 --mode pcb_only --checks erc,power,dfm,trace,panel,silkscreen,advanced,mech --json；实际 400×100、50件、1563归约记录、0坏行，层候选[1,2]，旧34层误判已修。exit3，28项灰、无已确认废券/加钱项，免费资格 UNKNOWN。与原生独立真实 DRC0 不矛盾，不表示电源/机械/工艺验收成功。没有真实金额、片数、类目、券面，所以未虚构；v0.41券目录新增“不支持拼版”限制，实际此前多部件可分离板必须如实核厂家分类。项目引用 https://jiepei.com/Activity/newfree.html，独立抓取仅返回WAF验证页，未获得正文/账户券面，不能认定可免费。严禁通过装饰铜假装功能连接以规避规则，未下单。
+完整脱敏复跑见 [CouponGuard 独立反馈](https://github.com/zfh278217606-spec/CouponGuard/blob/dot/realboard-panel-evidence-20261229/tests/evidence/handoff-v042-ef30ff1-20261229.md) 及 [新板真实输出](https://github.com/zfh278217606-spec/CouponGuard/blob/dot/realboard-panel-evidence-20261229/tests/evidence/v042-new-lantern-redacted.txt)。原生评审PDF不等于CAM制造文件。
