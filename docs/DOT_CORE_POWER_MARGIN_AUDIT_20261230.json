@@ -1,0 +1,300 @@
+{
+  "scope": "Read-only actual netlist; analytical scenario sweep, not actual electrical/thermal testing. eFuse is candidate, no module selected or ordered.",
+  "source_sha256": "a463060dd48e847dc767b1d8e108f0702252f338eb7548b52893123a445945a6",
+  "schematic_pcb_pin_maps_equal": true,
+  "J4": {
+    "1": "VIN_F",
+    "2": "GND",
+    "3": "5V",
+    "4": "GND"
+  },
+  "J5": {
+    "1": "5V",
+    "2": "5V_CORE"
+  },
+  "F1": {
+    "part": "JK16-200T",
+    "pinmap": {
+      "1": "VIN",
+      "2": "VIN_F"
+    },
+    "hold25_A": 2,
+    "trip25_A": 4,
+    "cold_resistance_min_ohm": 0.035,
+    "cold_resistance_max_ohm": 0.075,
+    "max_trip_s_at_6A": 15
+  },
+  "D1": {
+    "part": "1.5KE6.8A",
+    "pinmap": {
+      "1": "VIN_F",
+      "2": "GND"
+    }
+  },
+  "main_5V_caps": [
+    {
+      "ref": "C2",
+      "value": "1000uF",
+      "uF": 1000.0
+    },
+    {
+      "ref": "C3",
+      "value": "100uF",
+      "uF": 100.0
+    },
+    {
+      "ref": "C4",
+      "value": "470uF",
+      "uF": 470.0
+    },
+    {
+      "ref": "C5",
+      "value": "100nF",
+      "uF": 0.1
+    },
+    {
+      "ref": "C7",
+      "value": "100nF",
+      "uF": 0.1
+    },
+    {
+      "ref": "C8",
+      "value": "100uF",
+      "uF": 100.0
+    },
+    {
+      "ref": "C9",
+      "value": "100nF",
+      "uF": 0.1
+    }
+  ],
+  "nominal_total_uF": 1670.3,
+  "VIN_F_net_cap_count": 0,
+  "efuse_candidate": {
+    "part": "TPS259474LRPW",
+    "r_on_typ_ohm": 0.0283,
+    "r_on_max_ohm": 0.045,
+    "nominal_ILM_formula": 3334,
+    "accuracy_scenario_fraction": 0.1,
+    "resistor_tolerance_assumption": 0.01
+  },
+  "load_cases": [
+    {
+      "source_V": 4.75,
+      "load_A": 1.37,
+      "max_total_series_ohm_to_4_5V": 0.18248175182481752,
+      "fuse_25C_max_drop_V": 0.10275000000000001,
+      "efuse_max_drop_V": 0.06165,
+      "remaining_series_ohm_for_cable_contacts_PCB": 0.06248175182481752,
+      "rail_V_without_cable_contacts_PCB_drop": 4.5856,
+      "fuse_25C_max_power_W": 0.14076750000000002,
+      "efuse_max_power_W": 0.08446050000000001,
+      "ideal_cap_support_time_ms_from_source_to_4_5": 0.3047992700729926
+    },
+    {
+      "source_V": 5.0,
+      "load_A": 1.37,
+      "max_total_series_ohm_to_4_5V": 0.36496350364963503,
+      "fuse_25C_max_drop_V": 0.10275000000000001,
+      "efuse_max_drop_V": 0.06165,
+      "remaining_series_ohm_for_cable_contacts_PCB": 0.24496350364963504,
+      "rail_V_without_cable_contacts_PCB_drop": 4.8356,
+      "fuse_25C_max_power_W": 0.14076750000000002,
+      "efuse_max_power_W": 0.08446050000000001,
+      "ideal_cap_support_time_ms_from_source_to_4_5": 0.6095985401459852
+    },
+    {
+      "source_V": 5.25,
+      "load_A": 1.37,
+      "max_total_series_ohm_to_4_5V": 0.5474452554744526,
+      "fuse_25C_max_drop_V": 0.10275000000000001,
+      "efuse_max_drop_V": 0.06165,
+      "remaining_series_ohm_for_cable_contacts_PCB": 0.42744525547445256,
+      "rail_V_without_cable_contacts_PCB_drop": 5.0856,
+      "fuse_25C_max_power_W": 0.14076750000000002,
+      "efuse_max_power_W": 0.08446050000000001,
+      "ideal_cap_support_time_ms_from_source_to_4_5": 0.9143978102189779
+    },
+    {
+      "source_V": 4.75,
+      "load_A": 1.77,
+      "max_total_series_ohm_to_4_5V": 0.14124293785310735,
+      "fuse_25C_max_drop_V": 0.13275,
+      "efuse_max_drop_V": 0.07965,
+      "remaining_series_ohm_for_cable_contacts_PCB": 0.021242937853107352,
+      "rail_V_without_cable_contacts_PCB_drop": 4.5376,
+      "fuse_25C_max_power_W": 0.2349675,
+      "efuse_max_power_W": 0.1409805,
+      "ideal_cap_support_time_ms_from_source_to_4_5": 0.23591807909604517
+    },
+    {
+      "source_V": 5.0,
+      "load_A": 1.77,
+      "max_total_series_ohm_to_4_5V": 0.2824858757062147,
+      "fuse_25C_max_drop_V": 0.13275,
+      "efuse_max_drop_V": 0.07965,
+      "remaining_series_ohm_for_cable_contacts_PCB": 0.1624858757062147,
+      "rail_V_without_cable_contacts_PCB_drop": 4.7876,
+      "fuse_25C_max_power_W": 0.2349675,
+      "efuse_max_power_W": 0.1409805,
+      "ideal_cap_support_time_ms_from_source_to_4_5": 0.47183615819209035
+    },
+    {
+      "source_V": 5.25,
+      "load_A": 1.77,
+      "max_total_series_ohm_to_4_5V": 0.423728813559322,
+      "fuse_25C_max_drop_V": 0.13275,
+      "efuse_max_drop_V": 0.07965,
+      "remaining_series_ohm_for_cable_contacts_PCB": 0.303728813559322,
+      "rail_V_without_cable_contacts_PCB_drop": 5.0376,
+      "fuse_25C_max_power_W": 0.2349675,
+      "efuse_max_power_W": 0.1409805,
+      "ideal_cap_support_time_ms_from_source_to_4_5": 0.7077542372881356
+    },
+    {
+      "source_V": 4.75,
+      "load_A": 2,
+      "max_total_series_ohm_to_4_5V": 0.125,
+      "fuse_25C_max_drop_V": 0.15,
+      "efuse_max_drop_V": 0.09,
+      "remaining_series_ohm_for_cable_contacts_PCB": 0.0050000000000000044,
+      "rail_V_without_cable_contacts_PCB_drop": 4.51,
+      "fuse_25C_max_power_W": 0.3,
+      "efuse_max_power_W": 0.18,
+      "ideal_cap_support_time_ms_from_source_to_4_5": 0.20878749999999996
+    },
+    {
+      "source_V": 5.0,
+      "load_A": 2,
+      "max_total_series_ohm_to_4_5V": 0.25,
+      "fuse_25C_max_drop_V": 0.15,
+      "efuse_max_drop_V": 0.09,
+      "remaining_series_ohm_for_cable_contacts_PCB": 0.13,
+      "rail_V_without_cable_contacts_PCB_drop": 4.76,
+      "fuse_25C_max_power_W": 0.3,
+      "efuse_max_power_W": 0.18,
+      "ideal_cap_support_time_ms_from_source_to_4_5": 0.4175749999999999
+    },
+    {
+      "source_V": 5.25,
+      "load_A": 2,
+      "max_total_series_ohm_to_4_5V": 0.375,
+      "fuse_25C_max_drop_V": 0.15,
+      "efuse_max_drop_V": 0.09,
+      "remaining_series_ohm_for_cable_contacts_PCB": 0.255,
+      "rail_V_without_cable_contacts_PCB_drop": 5.01,
+      "fuse_25C_max_power_W": 0.3,
+      "efuse_max_power_W": 0.18,
+      "ideal_cap_support_time_ms_from_source_to_4_5": 0.6263624999999999
+    }
+  ],
+  "limiter_cases": [
+    {
+      "R_ohm": 1650,
+      "nominal_A": 2.0206060606060605,
+      "scenario_min_A": 1.8005400540054004,
+      "scenario_max_A": 2.245117845117845,
+      "margin_above_1_37A": 0.4305400540054003,
+      "margin_above_1_77A": 0.030540054005400386,
+      "steady_threshold_max_le_2A": false
+    },
+    {
+      "R_ohm": 1820,
+      "nominal_A": 1.8318681318681318,
+      "scenario_min_A": 1.6323577412686323,
+      "scenario_max_A": 2.0354090354090353,
+      "margin_above_1_37A": 0.2623577412686322,
+      "margin_above_1_77A": -0.1376422587313677,
+      "steady_threshold_max_le_2A": false
+    },
+    {
+      "R_ohm": 1850,
+      "nominal_A": 1.8021621621621622,
+      "scenario_min_A": 1.605887075194006,
+      "scenario_max_A": 2.0024024024024025,
+      "margin_above_1_37A": 0.23588707519400587,
+      "margin_above_1_77A": -0.16411292480599404,
+      "steady_threshold_max_le_2A": false
+    },
+    {
+      "R_ohm": 1870,
+      "nominal_A": 1.7828877005347594,
+      "scenario_min_A": 1.5887118123577064,
+      "scenario_max_A": 1.9809863339275107,
+      "margin_above_1_37A": 0.21871181235770631,
+      "margin_above_1_77A": -0.1812881876422936,
+      "steady_threshold_max_le_2A": true
+    },
+    {
+      "R_ohm": 1910,
+      "nominal_A": 1.7455497382198952,
+      "scenario_min_A": 1.5554403607900056,
+      "scenario_max_A": 1.939499709133217,
+      "margin_above_1_37A": 0.18544036079000548,
+      "margin_above_1_77A": -0.21455963920999443,
+      "steady_threshold_max_le_2A": true
+    },
+    {
+      "R_ohm": 2000,
+      "nominal_A": 1.667,
+      "scenario_min_A": 1.4854455445544554,
+      "scenario_max_A": 1.8522222222222224,
+      "margin_above_1_37A": 0.11544554455445533,
+      "margin_above_1_77A": -0.2845544554455446,
+      "steady_threshold_max_le_2A": true
+    }
+  ],
+  "inrush_cases": [
+    {
+      "slew_mV_us": 0.09,
+      "ideal_ramp_ms_to_5V": 55.55555555555556,
+      "nominal_bare_board_cap_charge_A": 0.150327,
+      "plus20pct_scenario_A": 0.18039239999999998
+    },
+    {
+      "slew_mV_us": 0.2,
+      "ideal_ramp_ms_to_5V": 25.0,
+      "nominal_bare_board_cap_charge_A": 0.33405999999999997,
+      "plus20pct_scenario_A": 0.400872
+    },
+    {
+      "slew_mV_us": 0.6,
+      "ideal_ramp_ms_to_5V": 8.333333333333334,
+      "nominal_bare_board_cap_charge_A": 1.0021799999999998,
+      "plus20pct_scenario_A": 1.202616
+    }
+  ],
+  "pg_threshold_scenarios": [
+    {
+      "ideal_PG_rise_nominal_V": 4.75,
+      "typical_fall_V": 4.314583333333334,
+      "worst_threshold_min_fall_V_no_resistor_tolerance": 4.259166666666667,
+      "max_rise_V_no_resistor_tolerance": 4.841041666666667
+    },
+    {
+      "ideal_PG_rise_nominal_V": 4.8,
+      "typical_fall_V": 4.36,
+      "worst_threshold_min_fall_V_no_resistor_tolerance": 4.304,
+      "max_rise_V_no_resistor_tolerance": 4.892
+    },
+    {
+      "ideal_PG_rise_nominal_V": 4.9,
+      "typical_fall_V": 4.4508333333333345,
+      "worst_threshold_min_fall_V_no_resistor_tolerance": 4.393666666666667,
+      "max_rise_V_no_resistor_tolerance": 4.993916666666668
+    },
+    {
+      "ideal_PG_rise_nominal_V": 5.0,
+      "typical_fall_V": 4.541666666666667,
+      "worst_threshold_min_fall_V_no_resistor_tolerance": 4.483333333333334,
+      "max_rise_V_no_resistor_tolerance": 5.095833333333334
+    }
+  ],
+  "ideal_cap_energy_J_5V": 0.020878749999999998,
+  "PG_ratio_lower_bound_for_4_5V_min_fall": 4.182156133828996,
+  "PG_max_rise_at_lower_bound_V": 5.114776951672862,
+  "ILIM_nominal_bounds_without_resistor_tolerance_for_1_77_to_2A": [
+    1.9666666666666666,
+    1.8181818181818181
+  ]
+}
