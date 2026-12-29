@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CouponGuard 报告 — PCB1</title>
+<style>
+body{font-family:system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+margin:2em auto;max-width:880px;padding:0 1em;color:#1c1c1c;line-height:1.6}
+h1{font-size:1.4em} h2{font-size:1.1em;margin-top:1.6em}
+.verdict{font-size:1.05em;font-weight:600}
+.cards{display:flex;gap:.6em;flex-wrap:wrap;margin:1em 0}
+.card{border:1px solid #ddd;border-radius:8px;padding:.6em 1em;min-width:6em;
+text-align:center}
+.card .n{font-size:1.6em;font-weight:700}
+table{border-collapse:collapse;width:100%;margin:.6em 0}
+th,td{border:1px solid #ddd;padding:.45em .6em;text-align:left;vertical-align:top}
+th{background:#f4f4f4}
+code{background:#f4f4f4;padding:.1em .3em;border-radius:4px}
+.meta{color:#666;font-size:.9em}
+@media print{body{margin:0;max-width:none}.card{break-inside:avoid}
+table{break-inside:auto}tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<h1>CouponGuard 报告 — PCB1</h1>
+<p class="meta">规则版本 2026-12-29</p>
+<p class="verdict">结论：🔴 免费券大概率失效 / 必须改版或付费</p>
+<div class="cards">
+<div class="card"><div class="n" style="color:#c0392b">1</div><div>🔴 红灯</div></div>
+<div class="card"><div class="n" style="color:#b7950b">0</div><div>🟡 黄灯</div></div>
+<div class="card"><div class="n" style="color:#1e8449">6</div><div>🟢 绿灯</div></div>
+<div class="card"><div class="n" style="color:#616a6b">13</div><div>⚪ 待确认</div></div>
+</div>
+<h2>检查明细</h2>
+<table><thead><tr><th>等级</th><th>规则</th><th>项目</th><th>详情</th><th>建议</th></tr></thead><tbody>
+<tr><td>🟢</td><td><code>ORDER-PARAMS</code></td><td>下单参数</td><td>下单参数齐全：阻焊颜色=black（CLI --solder-mask）；表面处理=OSP（CLI --surface-finish）；层数=2层（CLI --layers）；板厚=1.6mm（CLI --board-thickness）</td><td></td></tr>
+<tr><td>⚪</td><td><code>ORDER-LAYERS-CONFLICT</code></td><td>层数与工程不一致</td><td>下单层数 2 层（CLI --layers）小于工程实际用到的铜层数下界 33，工程不可能装进该层数，待确认</td><td>核对工程层叠与下单层数后复检</td></tr>
+<tr><td>🔴</td><td><code>BRD-SIZE-100</code></td><td>板框尺寸</td><td>400x100mm 超过免费券 100x100mm 上限，券失效</td><td>缩小板框，或改用不限尺寸的大板渠道</td></tr>
+<tr><td>🟢</td><td><code>PCB-BLK-2L</code></td><td>阻焊颜色</td><td>black / 2 层在免费范围内</td><td></td></tr>
+<tr><td>🟢</td><td><code>PCB-ENIG-FEE</code></td><td>表面处理</td><td>OSP 无额外工艺费风险</td><td></td></tr>
+<tr><td>⚪</td><td><code>PCB-VIA-IN-PAD</code></td><td>盘中孔</td><td>盘中孔状态无法确认</td><td>导出工程后复核</td></tr>
+<tr><td>🟢</td><td><code>ERC-I2C-001</code></td><td>I2C 地址冲突</td><td>元件清单中未检出已知 I2C 器件（地址表待数据手册核对）</td><td></td></tr>
+<tr><td>⚪</td><td><code>ERC-I2C-002</code></td><td>I2C 上拉电阻</td><td>无 nets 数据，无法确认 SDA/SCL 上拉（真实工程网络字段待提取）</td><td>补齐 BoardIR nets 后复检</td></tr>
+<tr><td>⚪</td><td><code>ERC-PWR-001</code></td><td>电源短路</td><td>无 nets 数据，无法确认电源网与 GND 是否短路（真实工程网络字段待提取）</td><td>补齐 BoardIR nets 后复检</td></tr>
+<tr><td>⚪</td><td><code>ERC-PIN-001</code></td><td>悬空引脚</td><td>无 pins 数据，无法确认引脚悬空（真实工程引脚字段待提取）</td><td>补齐 BoardIR pins 后复检</td></tr>
+<tr><td>⚪</td><td><code>PWR-WIDTH-001</code></td><td>电源线宽（IPC-2221）</td><td>无 power.traces 数据，无法校核线宽（真实工程走线字段待提取）</td><td>补齐走线电流/线宽/层别后复检</td></tr>
+<tr><td>⚪</td><td><code>PWR-DROP-001</code></td><td>走线压降</td><td>无 power.traces 数据，无法估算压降（真实工程走线字段待提取）</td><td>补齐走线电流/长度/线宽/电压后复检</td></tr>
+<tr><td>⚪</td><td><code>PWR-DECOUPLE-001</code></td><td>去耦电容距离</td><td>无 power.decoupling 数据，去耦电容存在性与距离待确认（真实工程坐标字段待提取）</td><td>补齐去耦电容及距电源脚距离后复检</td></tr>
+<tr><td>🟢</td><td><code>PWR-BQ25640-001</code></td><td>BQ25640 充电路径</td><td>元件清单未检出 BQ25640，本项不适用</td><td></td></tr>
+<tr><td>⚪</td><td><code>DFM-VIP-01</code></td><td>盘中孔孔边距</td><td>无 holes/vias 几何字段，盘中孔孔边距待确认</td><td>解析器提取孔位几何或用 JSON 补齐后复检</td></tr>
+<tr><td>⚪</td><td><code>DFM-AR-01</code></td><td>过孔环宽</td><td>无 pads/holes 焊盘几何字段，环宽待确认</td><td>解析器提取焊盘几何或用 JSON 补齐后复检</td></tr>
+<tr><td>⚪</td><td><code>DFM-SMB-01</code></td><td>阻焊桥</td><td>无 mask_openings 阻焊开窗几何字段，阻焊桥待确认</td><td>解析器提取开窗几何或用 JSON 补齐后复检</td></tr>
+<tr><td>⚪</td><td><code>DFM-FID-01</code></td><td>MARK 点</td><td>无 fiducials MARK 点几何字段，待确认</td><td>解析器提取 MARK 点或用 JSON 补齐后复检</td></tr>
+<tr><td>⚪</td><td><code>DFM-TRC-000</code></td><td>走线质量</td><td>无 traces 走线几何字段，走线质量待确认</td><td>解析器提取走线几何或用 JSON 补齐 traces 后复检</td></tr>
+<tr><td>🟢</td><td><code>OFFICIAL-DRC</code></td><td>官方 DRC</td><td>官方 DRC 无报错条目</td><td></td></tr>
+</tbody></table>
+<h2>不能白嫖的部分</h2>
+<p class="verdict">纯白嫖判定：🔴 不能纯白嫖</p>
+<table><thead><tr><th>类别</th><th>规则</th><th>项目/原因</th><th>价格</th><th>修复</th></tr></thead><tbody>
+<tr><td>废券级</td><td><code>BRD-SIZE-100</code></td><td>板框尺寸：400x100mm 超过免费券 100x100mm 上限，券失效</td><td>待确认（价格未与嘉立创官网当期下单页核对）<br>未官方核对，需 AI/用户去嘉立创官网计价器按当期选项核</td><td>缩小板框，或改用不限尺寸的大板渠道</td></tr>
+</tbody></table>
+<p>给 AI 的一句话：不能纯白嫖：1 项废券级、0 项加钱（BRD-SIZE-100），价格未官方核对保持 unknown，AI 需逐项判断改版消除还是去嘉立创官网计价器核要加多少钱；另有 13 项待确认。</p>
+<h2>费用账单</h2>
+<p>SMT 准入：<strong>数据不足，SMT 准入待确认</strong></p>
+<table><thead><tr><th>项目</th><th>规则</th><th>说明</th><th>金额</th></tr></thead><tbody>
+<tr><td>SMT（准入待确认）</td><td><code>IR-COMP-UNKNOWN</code></td><td>数据不足，SMT 准入待确认</td><td>待确认（SMT 准入待确认，费用待确认）</td></tr>
+<tr><td>PCB 打样（免费券失效）</td><td><code>BRD-SIZE-100</code></td><td>400x100mm 超过免费券 100x100mm 上限，券失效</td><td>待确认（以下单页为准）</td></tr>
+<tr><td><strong>合计</strong></td><td></td><td></td><td><strong>待确认（含待确认价格行，合计以下单页为准）</strong></td></tr>
+</tbody></table>
+<p class="meta">⚪ 价格快照：价格快照尚未与官网当期下单页核对，金额待确认</p>
+<h2>待确认清单（灰灯）</h2>
+<table><thead><tr><th>规则</th><th>缺什么</th><th>如何补</th></tr></thead><tbody>
+<tr><td><code>ORDER-LAYERS-CONFLICT</code></td><td>层数与工程不一致：下单层数 2 层（CLI --layers）小于工程实际用到的铜层数下界 33，工程不可能装进该层数，待确认</td><td>核对工程层叠与下单层数后复检</td></tr>
+<tr><td><code>PCB-VIA-IN-PAD</code></td><td>盘中孔：盘中孔状态无法确认</td><td>导出工程后复核</td></tr>
+<tr><td><code>ERC-I2C-002</code></td><td>I2C 上拉电阻：无 nets 数据，无法确认 SDA/SCL 上拉（真实工程网络字段待提取）</td><td>补齐 BoardIR nets 后复检</td></tr>
+<tr><td><code>ERC-PWR-001</code></td><td>电源短路：无 nets 数据，无法确认电源网与 GND 是否短路（真实工程网络字段待提取）</td><td>补齐 BoardIR nets 后复检</td></tr>
+<tr><td><code>ERC-PIN-001</code></td><td>悬空引脚：无 pins 数据，无法确认引脚悬空（真实工程引脚字段待提取）</td><td>补齐 BoardIR pins 后复检</td></tr>
+<tr><td><code>PWR-WIDTH-001</code></td><td>电源线宽（IPC-2221）：无 power.traces 数据，无法校核线宽（真实工程走线字段待提取）</td><td>补齐走线电流/线宽/层别后复检</td></tr>
+<tr><td><code>PWR-DROP-001</code></td><td>走线压降：无 power.traces 数据，无法估算压降（真实工程走线字段待提取）</td><td>补齐走线电流/长度/线宽/电压后复检</td></tr>
+<tr><td><code>PWR-DECOUPLE-001</code></td><td>去耦电容距离：无 power.decoupling 数据，去耦电容存在性与距离待确认（真实工程坐标字段待提取）</td><td>补齐去耦电容及距电源脚距离后复检</td></tr>
+<tr><td><code>DFM-VIP-01</code></td><td>盘中孔孔边距：无 holes/vias 几何字段，盘中孔孔边距待确认</td><td>解析器提取孔位几何或用 JSON 补齐后复检</td></tr>
+<tr><td><code>DFM-AR-01</code></td><td>过孔环宽：无 pads/holes 焊盘几何字段，环宽待确认</td><td>解析器提取焊盘几何或用 JSON 补齐后复检</td></tr>
+<tr><td><code>DFM-SMB-01</code></td><td>阻焊桥：无 mask_openings 阻焊开窗几何字段，阻焊桥待确认</td><td>解析器提取开窗几何或用 JSON 补齐后复检</td></tr>
+<tr><td><code>DFM-FID-01</code></td><td>MARK 点：无 fiducials MARK 点几何字段，待确认</td><td>解析器提取 MARK 点或用 JSON 补齐后复检</td></tr>
+<tr><td><code>DFM-TRC-000</code></td><td>走线质量：无 traces 走线几何字段，走线质量待确认</td><td>解析器提取走线几何或用 JSON 补齐 traces 后复检</td></tr>
+</tbody></table>
+<p class="meta">CouponGuard 离线报告 · 提取不到的数据报待确认，绝不给假绿灯 · 价格以嘉立创官网当期下单页为准</p>
+</body></html>

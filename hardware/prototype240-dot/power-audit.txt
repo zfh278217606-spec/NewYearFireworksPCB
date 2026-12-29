@@ -1,0 +1,19 @@
+Power copper actual paths
+VIN segments 3 width mm range 1.999 1.999 length mm 14.61 vias 0
+VIN_F segments 3 width mm range 1.999 1.999 length mm 18.78 vias 0
+5V segments 68 width mm range 1.699 1.999 length mm 619.29 vias 0
+5V_CORE segments 7 width mm range 0.8 0.8 length mm 33.7 vias 0
+GND segments 106 width mm range 1.001 1.001 length mm 896.26 vias 1
+J13 path Ohm 0.0215 single path worst Vdrop @1.77A 0.038
+J14 path Ohm 0.0401 single path worst Vdrop @1.77A 0.071
+J15 path Ohm 0.0494 single path worst Vdrop @1.77A 0.087
+J16 path Ohm 0.0584 single path worst Vdrop @1.77A 0.103
+J17 path Ohm 0.0644 single path worst Vdrop @1.77A 0.114
+J18 path Ohm 0.0755 single path worst Vdrop @1.77A 0.134
+J19 path Ohm 0.0866 single path worst Vdrop @1.77A 0.153
+J20 path Ohm 0.102 single path worst Vdrop @1.77A 0.18
+J21 path Ohm 0.093 single path worst Vdrop @1.77A 0.165
+J22 path Ohm 0.1083 single path worst Vdrop @1.77A 0.192
+U1 path Ohm 0.0158 single path worst Vdrop @1.77A 0.028
+J5 path Ohm 0.0438 single path worst Vdrop @1.77A 0.078
+Note: trace resistance 1 oz nominal copper, approximation excludes contact/fuse/current-limiter/return, not measured hardware; shared currents lower than full current on many branches.

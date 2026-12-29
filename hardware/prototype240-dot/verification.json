@@ -1,0 +1,379 @@
+{
+  "version": "JLCEDA Pro 4.1.140.8cc86230",
+  "design_base": "b0207ffeb2697ba32828adc3571cf48f2995ee60",
+  "project": "NewYearFireworksPCB-240-DOT-20261229",
+  "board": "PCB1",
+  "board_uuid": "1eb70c037fdc1d04",
+  "schematic_pages": 3,
+  "components": 54,
+  "netlist_pins": 201,
+  "schematic_pcb_netlist_mismatches": 0,
+  "intentional_NC": 27,
+  "track_segments": 432,
+  "vias": 18,
+  "enabled_copper_layers": [
+    1,
+    2
+  ],
+  "declared_layer_records": {
+    "1": {
+      "use": true,
+      "name": "Top Layer",
+      "type": "TOP"
+    },
+    "2": {
+      "use": true,
+      "name": "Bottom Layer",
+      "type": "BOTTOM"
+    },
+    "15": {
+      "use": false,
+      "name": "Inner1",
+      "type": "SIGNAL"
+    },
+    "16": {
+      "use": false,
+      "name": "Inner2",
+      "type": "SIGNAL"
+    },
+    "17": {
+      "use": false,
+      "name": "Inner3",
+      "type": "SIGNAL"
+    },
+    "18": {
+      "use": false,
+      "name": "Inner4",
+      "type": "SIGNAL"
+    },
+    "19": {
+      "use": false,
+      "name": "Inner5",
+      "type": "SIGNAL"
+    },
+    "20": {
+      "use": false,
+      "name": "Inner6",
+      "type": "SIGNAL"
+    },
+    "21": {
+      "use": false,
+      "name": "Inner7",
+      "type": "SIGNAL"
+    },
+    "22": {
+      "use": false,
+      "name": "Inner8",
+      "type": "SIGNAL"
+    },
+    "23": {
+      "use": false,
+      "name": "Inner9",
+      "type": "SIGNAL"
+    },
+    "24": {
+      "use": false,
+      "name": "Inner10",
+      "type": "SIGNAL"
+    },
+    "25": {
+      "use": false,
+      "name": "Inner11",
+      "type": "SIGNAL"
+    },
+    "26": {
+      "use": false,
+      "name": "Inner12",
+      "type": "SIGNAL"
+    },
+    "27": {
+      "use": false,
+      "name": "Inner13",
+      "type": "SIGNAL"
+    },
+    "28": {
+      "use": false,
+      "name": "Inner14",
+      "type": "SIGNAL"
+    },
+    "29": {
+      "use": false,
+      "name": "Inner15",
+      "type": "SIGNAL"
+    },
+    "30": {
+      "use": false,
+      "name": "Inner16",
+      "type": "SIGNAL"
+    },
+    "31": {
+      "use": false,
+      "name": "Inner17",
+      "type": "SIGNAL"
+    },
+    "32": {
+      "use": false,
+      "name": "Inner18",
+      "type": "SIGNAL"
+    },
+    "33": {
+      "use": false,
+      "name": "Inner19",
+      "type": "SIGNAL"
+    },
+    "34": {
+      "use": false,
+      "name": "Inner20",
+      "type": "SIGNAL"
+    },
+    "35": {
+      "use": false,
+      "name": "Inner21",
+      "type": "SIGNAL"
+    },
+    "36": {
+      "use": false,
+      "name": "Inner22",
+      "type": "SIGNAL"
+    },
+    "37": {
+      "use": false,
+      "name": "Inner23",
+      "type": "SIGNAL"
+    },
+    "38": {
+      "use": false,
+      "name": "Inner24",
+      "type": "SIGNAL"
+    },
+    "39": {
+      "use": false,
+      "name": "Inner25",
+      "type": "SIGNAL"
+    },
+    "40": {
+      "use": false,
+      "name": "Inner26",
+      "type": "SIGNAL"
+    },
+    "41": {
+      "use": false,
+      "name": "Inner27",
+      "type": "SIGNAL"
+    },
+    "42": {
+      "use": false,
+      "name": "Inner28",
+      "type": "SIGNAL"
+    },
+    "43": {
+      "use": false,
+      "name": "Inner29",
+      "type": "SIGNAL"
+    },
+    "44": {
+      "use": false,
+      "name": "Inner30",
+      "type": "SIGNAL"
+    },
+    "45": {
+      "use": false,
+      "name": "Inner31",
+      "type": "SIGNAL"
+    },
+    "46": {
+      "use": false,
+      "name": "Inner32",
+      "type": "SIGNAL"
+    }
+  },
+  "gerber_copper_files": [
+    "Gerber_TopLayer.GTL",
+    "Gerber_BottomLayer.GBL"
+  ],
+  "mounting_holes_3p2mm": 6,
+  "board_outline_mm": [
+    400,
+    100
+  ],
+  "drc_passed": true,
+  "drc_raw": [],
+  "erc": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "befc2e640290aa92",
+          "sheet": "c953b23fb8fbc476",
+          "name": "R1($1I15)"
+        },
+        {
+          "primitiveId": "0da8f69df16d0c83",
+          "sheet": "c953b23fb8fbc476",
+          "name": "C1($1I16)"
+        },
+        {
+          "primitiveId": "3c1cde431152f603",
+          "sheet": "c953b23fb8fbc476",
+          "name": "R2($1I17)"
+        },
+        {
+          "primitiveId": "7c58ee961bf44055",
+          "sheet": "c953b23fb8fbc476",
+          "name": "R3($1I18)"
+        },
+        {
+          "primitiveId": "7f23dfc3a85b0488",
+          "sheet": "4b871a9053895301",
+          "name": "C2($2I6)"
+        },
+        {
+          "primitiveId": "5a1a32b6d4e450ce",
+          "sheet": "4b871a9053895301",
+          "name": "C3($2I7)"
+        },
+        {
+          "primitiveId": "5d3c7169f4de5367",
+          "sheet": "4b871a9053895301",
+          "name": "C4($2I8)"
+        },
+        {
+          "primitiveId": "baa971e2a311af71",
+          "sheet": "4b871a9053895301",
+          "name": "C5($2I9)"
+        },
+        {
+          "primitiveId": "9066ce9f070d08b4",
+          "sheet": "4b871a9053895301",
+          "name": "R4($2I10)"
+        },
+        {
+          "primitiveId": "4bd83546940a6906",
+          "sheet": "4b871a9053895301",
+          "name": "R5($2I11)"
+        },
+        {
+          "primitiveId": "d330628d7fbdb2f6",
+          "sheet": "4b871a9053895301",
+          "name": "R6($2I12)"
+        },
+        {
+          "primitiveId": "7934449765fe9f11",
+          "sheet": "4b871a9053895301",
+          "name": "R7($2I13)"
+        },
+        {
+          "primitiveId": "962c57ccca73dc18",
+          "sheet": "4b871a9053895301",
+          "name": "R8($2I14)"
+        },
+        {
+          "primitiveId": "f4d8d05eb509a035",
+          "sheet": "4b871a9053895301",
+          "name": "R9($2I16)"
+        },
+        {
+          "primitiveId": "03407bd4f91043b7",
+          "sheet": "4b871a9053895301",
+          "name": "R10($2I17)"
+        },
+        {
+          "primitiveId": "95ba1370a8656bd4",
+          "sheet": "4b871a9053895301",
+          "name": "R11($2I18)"
+        },
+        {
+          "primitiveId": "d88c09a178a39910",
+          "sheet": "5e557c9a18c2d003",
+          "name": "R12($3I3)"
+        },
+        {
+          "primitiveId": "e854c15be6d8061b",
+          "sheet": "5e557c9a18c2d003",
+          "name": "R13($3I5)"
+        },
+        {
+          "primitiveId": "09c79c10d9007a74",
+          "sheet": "5e557c9a18c2d003",
+          "name": "R14($3I7)"
+        },
+        {
+          "primitiveId": "294b5ddf70a7a20d",
+          "sheet": "5e557c9a18c2d003",
+          "name": "R15($3I9)"
+        },
+        {
+          "primitiveId": "0428cbb890996b3f",
+          "sheet": "5e557c9a18c2d003",
+          "name": "R16($3I11)"
+        },
+        {
+          "primitiveId": "9fb4642692e3b8bb",
+          "sheet": "5e557c9a18c2d003",
+          "name": "R17($3I13)"
+        },
+        {
+          "primitiveId": "b98a08fdea3c9104",
+          "sheet": "5e557c9a18c2d003",
+          "name": "R18($3I15)"
+        },
+        {
+          "primitiveId": "131d58d7e9232da5",
+          "sheet": "5e557c9a18c2d003",
+          "name": "R19($3I17)"
+        },
+        {
+          "primitiveId": "da9e0b1a11ad4730",
+          "sheet": "5e557c9a18c2d003",
+          "name": "J21($3I18)"
+        },
+        {
+          "primitiveId": "6c4e4dad505ea6ae",
+          "sheet": "5e557c9a18c2d003",
+          "name": "R20($3I19)"
+        },
+        {
+          "primitiveId": "d137e27748850e2e",
+          "sheet": "5e557c9a18c2d003",
+          "name": "J22($3I20)"
+        },
+        {
+          "primitiveId": "0aa70552a2ea0c3d",
+          "sheet": "5e557c9a18c2d003",
+          "name": "R21($3I21)"
+        }
+      ]
+    }
+  ],
+  "pcb_sha256": "051ad3c7a34b06741c39bea97165b571079313095c4d0766f1d26752cad03c2e",
+  "powers": {
+    "5V": {
+      "width_min_mm": 1.69926,
+      "width_max_mm": 1.99898
+    },
+    "GND": {
+      "width_min_mm": 1.0007599999999999,
+      "width_max_mm": 1.0007599999999999
+    },
+    "VIN": {
+      "width_min_mm": 1.99898,
+      "width_max_mm": 1.99898
+    },
+    "VIN_F": {
+      "width_min_mm": 1.99898,
+      "width_max_mm": 1.99898
+    },
+    "5V_CORE": {
+      "width_min_mm": 0.8000999999999999,
+      "width_max_mm": 0.8000999999999999
+    }
+  },
+  "coupon_guard_sha": "5120d0e71ed245bd163329c44c5c65814154d4a9",
+  "coupon_guard_tests": {
+    "utf8": 217,
+    "gbk_failures": 14
+  },
+  "physical_hardware_test": "not run",
+  "coupon_checkout": "not run"
+}
