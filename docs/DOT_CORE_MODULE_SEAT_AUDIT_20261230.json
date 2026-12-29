@@ -1,0 +1,494 @@
+{
+  "source_sha256": "a463060dd48e847dc767b1d8e108f0702252f338eb7548b52893123a445945a6",
+  "source": "official EDA readback pins, immutable native PCB",
+  "interfaces": {
+    "J1": {
+      "pins": 16,
+      "pitch_min_mm": 2.54,
+      "pitch_max_mm": 2.54,
+      "span_mm": 38.1,
+      "hole_diameters_mm": [
+        1.0
+      ],
+      "net_pin_order": [
+        "GND",
+        "LUX",
+        "PIR",
+        "",
+        "",
+        "",
+        "GND",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "3V3",
+        "GND",
+        "",
+        "5V_CORE"
+      ]
+    },
+    "J2": {
+      "pins": 16,
+      "pitch_min_mm": 2.54,
+      "pitch_max_mm": 2.54,
+      "span_mm": 38.1,
+      "hole_diameters_mm": [
+        1.0
+      ],
+      "net_pin_order": [
+        "GND",
+        "3V3",
+        "SCL",
+        "MOTOR_PWM",
+        "LED_EN",
+        "DF_TX",
+        "DF_RX",
+        "",
+        "GND",
+        "3V3",
+        "SDA",
+        "LED_EXT",
+        "LED_PILLAR",
+        "",
+        "5V_CORE",
+        "GND"
+      ]
+    },
+    "J3": {
+      "pins": 2,
+      "pitch_min_mm": 4.9987,
+      "pitch_max_mm": 4.9987,
+      "span_mm": 4.9987,
+      "hole_diameters_mm": [
+        1.2
+      ],
+      "net_pin_order": [
+        "VIN",
+        "GND"
+      ]
+    },
+    "J4": {
+      "pins": 4,
+      "pitch_min_mm": 2.4994,
+      "pitch_max_mm": 2.5019,
+      "span_mm": 7.5006,
+      "hole_diameters_mm": [
+        1.05
+      ],
+      "net_pin_order": [
+        "VIN_F",
+        "GND",
+        "5V",
+        "GND"
+      ]
+    },
+    "J5": {
+      "pins": 2,
+      "pitch_min_mm": 2.5019,
+      "pitch_max_mm": 2.5019,
+      "span_mm": 2.5019,
+      "hole_diameters_mm": [
+        1.1
+      ],
+      "net_pin_order": [
+        "5V",
+        "5V_CORE"
+      ]
+    },
+    "J6": {
+      "pins": 3,
+      "pitch_min_mm": 2.54,
+      "pitch_max_mm": 2.54,
+      "span_mm": 5.08,
+      "hole_diameters_mm": [
+        1.02
+      ],
+      "net_pin_order": [
+        "5V",
+        "PIR",
+        "GND"
+      ]
+    },
+    "J7": {
+      "pins": 4,
+      "pitch_min_mm": 2.54,
+      "pitch_max_mm": 2.54,
+      "span_mm": 7.62,
+      "hole_diameters_mm": [
+        1.1
+      ],
+      "net_pin_order": [
+        "3V3",
+        "GND",
+        "SDA",
+        "SCL"
+      ]
+    },
+    "J8": {
+      "pins": 3,
+      "pitch_min_mm": 2.54,
+      "pitch_max_mm": 2.54,
+      "span_mm": 5.08,
+      "hole_diameters_mm": [
+        1.02
+      ],
+      "net_pin_order": [
+        "3V3",
+        "TOUCH",
+        "GND"
+      ]
+    },
+    "J9": {
+      "pins": 2,
+      "pitch_min_mm": 2.5019,
+      "pitch_max_mm": 2.5019,
+      "span_mm": 2.5019,
+      "hole_diameters_mm": [
+        1.1
+      ],
+      "net_pin_order": [
+        "KEY1",
+        "GND"
+      ]
+    },
+    "J10": {
+      "pins": 2,
+      "pitch_min_mm": 2.4994,
+      "pitch_max_mm": 2.4994,
+      "span_mm": 2.4994,
+      "hole_diameters_mm": [
+        1.1
+      ],
+      "net_pin_order": [
+        "KEY2",
+        "GND"
+      ]
+    },
+    "J11": {
+      "pins": 2,
+      "pitch_min_mm": 2.4994,
+      "pitch_max_mm": 2.4994,
+      "span_mm": 2.4994,
+      "hole_diameters_mm": [
+        1.1
+      ],
+      "net_pin_order": [
+        "SPK_P",
+        "SPK_N"
+      ]
+    },
+    "J12": {
+      "pins": 3,
+      "pitch_min_mm": 2.4994,
+      "pitch_max_mm": 2.5019,
+      "span_mm": 5.0013,
+      "hole_diameters_mm": [
+        1.1
+      ],
+      "net_pin_order": [
+        "5V",
+        "GND",
+        "DIN_PILLAR"
+      ]
+    },
+    "J13": {
+      "pins": 3,
+      "pitch_min_mm": 2.4994,
+      "pitch_max_mm": 2.4994,
+      "span_mm": 4.9987,
+      "hole_diameters_mm": [
+        1.1
+      ],
+      "net_pin_order": [
+        "5V",
+        "GND",
+        "DIN_EXT"
+      ]
+    },
+    "J14": {
+      "pins": 2,
+      "pitch_min_mm": 2.4994,
+      "pitch_max_mm": 2.4994,
+      "span_mm": 2.4994,
+      "hole_diameters_mm": [
+        1.1
+      ],
+      "net_pin_order": [
+        "5V",
+        "MOTOR_SW"
+      ]
+    }
+  },
+  "mechanical_rows": {
+    "U1": {
+      "rowA": {
+        "pins": 8,
+        "pitch_min_mm": 2.54,
+        "pitch_max_mm": 2.54,
+        "span_mm": 17.78,
+        "hole_diameters_mm": [
+          1.02
+        ],
+        "net_pin_order": [
+          "5V",
+          "DF_RX_IN",
+          "DF_RX",
+          "",
+          "",
+          "SPK_N",
+          "GND",
+          "SPK_P"
+        ]
+      },
+      "rowB": {
+        "pins": 8,
+        "pitch_min_mm": 2.54,
+        "pitch_max_mm": 2.54,
+        "span_mm": 17.78,
+        "hole_diameters_mm": [
+          1.02
+        ],
+        "net_pin_order": [
+          "",
+          "GND",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "row_gap_mm": 18.034
+    },
+    "U2": {
+      "rowA": {
+        "pins": 8,
+        "pitch_min_mm": 2.54,
+        "pitch_max_mm": 2.54,
+        "span_mm": 17.78,
+        "hole_diameters_mm": [
+          0.8
+        ],
+        "net_pin_order": [
+          "GND",
+          "GND",
+          "GND",
+          "KEY1",
+          "KEY2",
+          "TOUCH",
+          "",
+          "GND"
+        ]
+      },
+      "rowB": {
+        "pins": 8,
+        "pitch_min_mm": 2.54,
+        "pitch_max_mm": 2.54,
+        "span_mm": 17.78,
+        "hole_diameters_mm": [
+          0.8
+        ],
+        "net_pin_order": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "SCL",
+          "SDA",
+          "3V3"
+        ]
+      },
+      "row_gap_mm": 7.62
+    },
+    "U3": {
+      "rowA": {
+        "pins": 7,
+        "pitch_min_mm": 2.54,
+        "pitch_max_mm": 2.54,
+        "span_mm": 15.24,
+        "hole_diameters_mm": [
+          1.0
+        ],
+        "net_pin_order": [
+          "OE_N",
+          "LED_PILLAR",
+          "BUF_PILLAR",
+          "OE_N",
+          "LED_EXT",
+          "BUF_EXT",
+          "GND"
+        ]
+      },
+      "rowB": {
+        "pins": 7,
+        "pitch_min_mm": 2.54,
+        "pitch_max_mm": 2.54,
+        "span_mm": 15.24,
+        "hole_diameters_mm": [
+          1.0
+        ],
+        "net_pin_order": [
+          "",
+          "GND",
+          "5V",
+          "",
+          "GND",
+          "5V",
+          "5V"
+        ]
+      },
+      "row_gap_mm": 7.62
+    },
+    "U4": {
+      "rowA": {
+        "pins": 4,
+        "pitch_min_mm": 2.54,
+        "pitch_max_mm": 2.54,
+        "span_mm": 7.62,
+        "hole_diameters_mm": [
+          1.0
+        ],
+        "net_pin_order": [
+          "",
+          "MOTOR_PWM",
+          "GND",
+          "GND"
+        ]
+      },
+      "rowB": {
+        "pins": 4,
+        "pitch_min_mm": 2.54,
+        "pitch_max_mm": 2.54,
+        "span_mm": 7.62,
+        "hole_diameters_mm": [
+          1.0
+        ],
+        "net_pin_order": [
+          "",
+          "5V",
+          "GATE_RAW",
+          ""
+        ]
+      },
+      "row_gap_mm": 7.8994
+    },
+    "CORE": {
+      "row_gap_same_pin_mm": 17.78,
+      "J1_J2_pin_same_longitudinal_alignment_mm": 0.0
+    }
+  },
+  "orientation_checks": {
+    "C3_180": [
+      {
+        "board_contact_expected_module_pin": 7,
+        "board_net": "GND",
+        "actual_module_pin_rotated": 26,
+        "intended_net_for_actual_module_pin": "3V3"
+      },
+      {
+        "board_contact_expected_module_pin": 13,
+        "board_net": "3V3",
+        "actual_module_pin_rotated": 20,
+        "intended_net_for_actual_module_pin": "MOTOR_PWM"
+      },
+      {
+        "board_contact_expected_module_pin": 14,
+        "board_net": "GND",
+        "actual_module_pin_rotated": 19,
+        "intended_net_for_actual_module_pin": "SCL"
+      },
+      {
+        "board_contact_expected_module_pin": 16,
+        "board_net": "5V_CORE",
+        "actual_module_pin_rotated": 17,
+        "intended_net_for_actual_module_pin": "GND"
+      },
+      {
+        "board_contact_expected_module_pin": 17,
+        "board_net": "GND",
+        "actual_module_pin_rotated": 16,
+        "intended_net_for_actual_module_pin": "5V_CORE"
+      },
+      {
+        "board_contact_expected_module_pin": 18,
+        "board_net": "3V3",
+        "actual_module_pin_rotated": 15,
+        "intended_net_for_actual_module_pin": ""
+      },
+      {
+        "board_contact_expected_module_pin": 25,
+        "board_net": "GND",
+        "actual_module_pin_rotated": 8,
+        "intended_net_for_actual_module_pin": ""
+      },
+      {
+        "board_contact_expected_module_pin": 26,
+        "board_net": "3V3",
+        "actual_module_pin_rotated": 7,
+        "intended_net_for_actual_module_pin": "GND"
+      },
+      {
+        "board_contact_expected_module_pin": 31,
+        "board_net": "5V_CORE",
+        "actual_module_pin_rotated": 2,
+        "intended_net_for_actual_module_pin": "LUX"
+      }
+    ],
+    "DF_180": [
+      {
+        "board_pin": 1,
+        "net": "5V",
+        "actual_module_pin_rotated": 9,
+        "correct_net_of_wrong_module_pin": ""
+      },
+      {
+        "board_pin": 7,
+        "net": "GND",
+        "actual_module_pin_rotated": 15,
+        "correct_net_of_wrong_module_pin": ""
+      },
+      {
+        "board_pin": 10,
+        "net": "GND",
+        "actual_module_pin_rotated": 2,
+        "correct_net_of_wrong_module_pin": "DF_RX_IN"
+      }
+    ]
+  },
+  "rf_geometry": {
+    "actual_keepout_dimensions_mm": [
+      13.0,
+      8.5
+    ],
+    "actual_keepout_layers": 12,
+    "prohibited": [
+      "TRACK",
+      "COPPER",
+      "FILL"
+    ],
+    "actual_keepout_scan": {
+      "line_centerline_intersects": 0,
+      "line_nets": {},
+      "via_centers": 0,
+      "pad_centers_refs": []
+    },
+    "nominal_21mm_full_width_from_first_pin_to_carrier_edge_height_mm": 8.4503,
+    "nominal_full_width_scan": {
+      "line_centerline_intersects": 10,
+      "line_nets": {
+        "GND": 10
+      },
+      "via_centers": 0,
+      "pad_centers_refs": [
+        "J1.1",
+        "J2.1"
+      ]
+    },
+    "nominal_ground_pours_count": 2,
+    "disclaimer": "Actual antenna shape/feed position and RF clearance not obtained from physical module; full module width proxy from first-pin line to carrier edge, centerline/center scan only, not copper envelope/solid fill/RF simulation."
+  }
+}
