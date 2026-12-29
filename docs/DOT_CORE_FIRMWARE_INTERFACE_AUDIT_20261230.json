@@ -1,0 +1,677 @@
+{
+  "scope": "Read-only actual official schematic and PCB netlist matched 184/184; no physical board/firmware run. Source hash matches previous frozen candidate.",
+  "source_sha256": "a463060dd48e847dc767b1d8e108f0702252f338eb7548b52893123a445945a6",
+  "core_map": [
+    {
+      "core_number": 1,
+      "manufacturer_name": "GND",
+      "board_connector": "J1.1",
+      "pcb_net": "GND"
+    },
+    {
+      "core_number": 2,
+      "manufacturer_name": "GPIO0",
+      "board_connector": "J1.2",
+      "pcb_net": "LUX"
+    },
+    {
+      "core_number": 3,
+      "manufacturer_name": "GPIO1",
+      "board_connector": "J1.3",
+      "pcb_net": "PIR"
+    },
+    {
+      "core_number": 4,
+      "manufacturer_name": "GPIO12",
+      "board_connector": "J1.4",
+      "pcb_net": "NC"
+    },
+    {
+      "core_number": 5,
+      "manufacturer_name": "GPIO18",
+      "board_connector": "J1.5",
+      "pcb_net": "NC"
+    },
+    {
+      "core_number": 6,
+      "manufacturer_name": "GPIO19",
+      "board_connector": "J1.6",
+      "pcb_net": "NC"
+    },
+    {
+      "core_number": 7,
+      "manufacturer_name": "GND",
+      "board_connector": "J1.7",
+      "pcb_net": "GND"
+    },
+    {
+      "core_number": 8,
+      "manufacturer_name": "GPIO20",
+      "board_connector": "J1.8",
+      "pcb_net": "NC"
+    },
+    {
+      "core_number": 9,
+      "manufacturer_name": "GPIO21",
+      "board_connector": "J1.9",
+      "pcb_net": "NC"
+    },
+    {
+      "core_number": 10,
+      "manufacturer_name": "GPIO13",
+      "board_connector": "J1.10",
+      "pcb_net": "NC"
+    },
+    {
+      "core_number": 11,
+      "manufacturer_name": "NC",
+      "board_connector": "J1.11",
+      "pcb_net": "NC"
+    },
+    {
+      "core_number": 12,
+      "manufacturer_name": "RESET",
+      "board_connector": "J1.12",
+      "pcb_net": "NC"
+    },
+    {
+      "core_number": 13,
+      "manufacturer_name": "3V3",
+      "board_connector": "J1.13",
+      "pcb_net": "3V3"
+    },
+    {
+      "core_number": 14,
+      "manufacturer_name": "GND",
+      "board_connector": "J1.14",
+      "pcb_net": "GND"
+    },
+    {
+      "core_number": 15,
+      "manufacturer_name": "PWB",
+      "board_connector": "J1.15",
+      "pcb_net": "NC"
+    },
+    {
+      "core_number": 16,
+      "manufacturer_name": "5V_VBUS",
+      "board_connector": "J1.16",
+      "pcb_net": "5V_CORE"
+    },
+    {
+      "core_number": 17,
+      "manufacturer_name": "GND",
+      "board_connector": "J2.1",
+      "pcb_net": "GND"
+    },
+    {
+      "core_number": 18,
+      "manufacturer_name": "3V3",
+      "board_connector": "J2.2",
+      "pcb_net": "3V3"
+    },
+    {
+      "core_number": 19,
+      "manufacturer_name": "GPIO2",
+      "board_connector": "J2.3",
+      "pcb_net": "SCL"
+    },
+    {
+      "core_number": 20,
+      "manufacturer_name": "GPIO3",
+      "board_connector": "J2.4",
+      "pcb_net": "MOTOR_PWM"
+    },
+    {
+      "core_number": 21,
+      "manufacturer_name": "GPIO10",
+      "board_connector": "J2.5",
+      "pcb_net": "LED_EN"
+    },
+    {
+      "core_number": 22,
+      "manufacturer_name": "GPIO6",
+      "board_connector": "J2.6",
+      "pcb_net": "DF_TX"
+    },
+    {
+      "core_number": 23,
+      "manufacturer_name": "GPIO7",
+      "board_connector": "J2.7",
+      "pcb_net": "DF_RX"
+    },
+    {
+      "core_number": 24,
+      "manufacturer_name": "GPIO11",
+      "board_connector": "J2.8",
+      "pcb_net": "NC"
+    },
+    {
+      "core_number": 25,
+      "manufacturer_name": "GND",
+      "board_connector": "J2.9",
+      "pcb_net": "GND"
+    },
+    {
+      "core_number": 26,
+      "manufacturer_name": "3V3",
+      "board_connector": "J2.10",
+      "pcb_net": "3V3"
+    },
+    {
+      "core_number": 27,
+      "manufacturer_name": "GPIO5",
+      "board_connector": "J2.11",
+      "pcb_net": "SDA"
+    },
+    {
+      "core_number": 28,
+      "manufacturer_name": "GPIO4",
+      "board_connector": "J2.12",
+      "pcb_net": "LED_EXT"
+    },
+    {
+      "core_number": 29,
+      "manufacturer_name": "GPIO8",
+      "board_connector": "J2.13",
+      "pcb_net": "LED_PILLAR"
+    },
+    {
+      "core_number": 30,
+      "manufacturer_name": "GPIO9_BOOT",
+      "board_connector": "J2.14",
+      "pcb_net": "NC"
+    },
+    {
+      "core_number": 31,
+      "manufacturer_name": "5V_VBUS",
+      "board_connector": "J2.15",
+      "pcb_net": "5V_CORE"
+    },
+    {
+      "core_number": 32,
+      "manufacturer_name": "GND",
+      "board_connector": "J2.16",
+      "pcb_net": "GND"
+    }
+  ],
+  "core_map_checks": 32,
+  "checks": {
+    "pcf_address_straps": {
+      "total": 3,
+      "passed": 3,
+      "items": [
+        {
+          "ref_pin": "U2.1",
+          "expected": "GND",
+          "actual": "GND",
+          "pass": true
+        },
+        {
+          "ref_pin": "U2.2",
+          "expected": "GND",
+          "actual": "GND",
+          "pass": true
+        },
+        {
+          "ref_pin": "U2.3",
+          "expected": "GND",
+          "actual": "GND",
+          "pass": true
+        }
+      ]
+    },
+    "pcf_inputs": {
+      "total": 11,
+      "passed": 11,
+      "items": [
+        {
+          "ref_pin": "U2.4",
+          "expected": "KEY1",
+          "actual": "KEY1",
+          "pass": true
+        },
+        {
+          "ref_pin": "U2.5",
+          "expected": "KEY2",
+          "actual": "KEY2",
+          "pass": true
+        },
+        {
+          "ref_pin": "U2.6",
+          "expected": "TOUCH",
+          "actual": "TOUCH",
+          "pass": true
+        },
+        {
+          "ref_pin": "U2.13",
+          "expected": "NC",
+          "actual": "NC",
+          "pass": true
+        },
+        {
+          "ref_pin": "J8.1",
+          "expected": "3V3",
+          "actual": "3V3",
+          "pass": true
+        },
+        {
+          "ref_pin": "J8.2",
+          "expected": "TOUCH",
+          "actual": "TOUCH",
+          "pass": true
+        },
+        {
+          "ref_pin": "J8.3",
+          "expected": "GND",
+          "actual": "GND",
+          "pass": true
+        },
+        {
+          "ref_pin": "J9.1",
+          "expected": "KEY1",
+          "actual": "KEY1",
+          "pass": true
+        },
+        {
+          "ref_pin": "J9.2",
+          "expected": "GND",
+          "actual": "GND",
+          "pass": true
+        },
+        {
+          "ref_pin": "J10.1",
+          "expected": "KEY2",
+          "actual": "KEY2",
+          "pass": true
+        },
+        {
+          "ref_pin": "J10.2",
+          "expected": "GND",
+          "actual": "GND",
+          "pass": true
+        }
+      ]
+    },
+    "i2c_and_boot": {
+      "total": 8,
+      "passed": 8,
+      "items": [
+        {
+          "ref_pin": "R3.1",
+          "expected": "3V3",
+          "actual": "3V3",
+          "pass": true
+        },
+        {
+          "ref_pin": "R3.2",
+          "expected": "SCL",
+          "actual": "SCL",
+          "pass": true
+        },
+        {
+          "ref_pin": "R4.1",
+          "expected": "3V3",
+          "actual": "3V3",
+          "pass": true
+        },
+        {
+          "ref_pin": "R4.2",
+          "expected": "SDA",
+          "actual": "SDA",
+          "pass": true
+        },
+        {
+          "ref_pin": "R5.1",
+          "expected": "3V3",
+          "actual": "3V3",
+          "pass": true
+        },
+        {
+          "ref_pin": "R5.2",
+          "expected": "SCL",
+          "actual": "SCL",
+          "pass": true
+        },
+        {
+          "ref_pin": "R6.1",
+          "expected": "3V3",
+          "actual": "3V3",
+          "pass": true
+        },
+        {
+          "ref_pin": "R6.2",
+          "expected": "LED_PILLAR",
+          "actual": "LED_PILLAR",
+          "pass": true
+        }
+      ]
+    },
+    "led_output": {
+      "total": 19,
+      "passed": 19,
+      "items": [
+        {
+          "ref_pin": "R7.1",
+          "expected": "5V",
+          "actual": "5V",
+          "pass": true
+        },
+        {
+          "ref_pin": "R7.2",
+          "expected": "OE_N",
+          "actual": "OE_N",
+          "pass": true
+        },
+        {
+          "ref_pin": "R8.1",
+          "expected": "LED_EN",
+          "actual": "LED_EN",
+          "pass": true
+        },
+        {
+          "ref_pin": "R8.2",
+          "expected": "BASE",
+          "actual": "BASE",
+          "pass": true
+        },
+        {
+          "ref_pin": "R9.1",
+          "expected": "BASE",
+          "actual": "BASE",
+          "pass": true
+        },
+        {
+          "ref_pin": "R9.2",
+          "expected": "GND",
+          "actual": "GND",
+          "pass": true
+        },
+        {
+          "ref_pin": "Q1.1",
+          "expected": "OE_N",
+          "actual": "OE_N",
+          "pass": true
+        },
+        {
+          "ref_pin": "Q1.2",
+          "expected": "BASE",
+          "actual": "BASE",
+          "pass": true
+        },
+        {
+          "ref_pin": "Q1.3",
+          "expected": "GND",
+          "actual": "GND",
+          "pass": true
+        },
+        {
+          "ref_pin": "U3.1",
+          "expected": "OE_N",
+          "actual": "OE_N",
+          "pass": true
+        },
+        {
+          "ref_pin": "U3.4",
+          "expected": "OE_N",
+          "actual": "OE_N",
+          "pass": true
+        },
+        {
+          "ref_pin": "U3.2",
+          "expected": "LED_PILLAR",
+          "actual": "LED_PILLAR",
+          "pass": true
+        },
+        {
+          "ref_pin": "U3.5",
+          "expected": "LED_EXT",
+          "actual": "LED_EXT",
+          "pass": true
+        },
+        {
+          "ref_pin": "U3.3",
+          "expected": "BUF_PILLAR",
+          "actual": "BUF_PILLAR",
+          "pass": true
+        },
+        {
+          "ref_pin": "U3.6",
+          "expected": "BUF_EXT",
+          "actual": "BUF_EXT",
+          "pass": true
+        },
+        {
+          "ref_pin": "U3.10",
+          "expected": "5V",
+          "actual": "5V",
+          "pass": true
+        },
+        {
+          "ref_pin": "U3.13",
+          "expected": "5V",
+          "actual": "5V",
+          "pass": true
+        },
+        {
+          "ref_pin": "U3.9",
+          "expected": "GND",
+          "actual": "GND",
+          "pass": true
+        },
+        {
+          "ref_pin": "U3.12",
+          "expected": "GND",
+          "actual": "GND",
+          "pass": true
+        }
+      ]
+    },
+    "motor": {
+      "total": 11,
+      "passed": 11,
+      "items": [
+        {
+          "ref_pin": "U4.2",
+          "expected": "MOTOR_PWM",
+          "actual": "MOTOR_PWM",
+          "pass": true
+        },
+        {
+          "ref_pin": "U4.4",
+          "expected": "GND",
+          "actual": "GND",
+          "pass": true
+        },
+        {
+          "ref_pin": "U4.6",
+          "expected": "5V",
+          "actual": "5V",
+          "pass": true
+        },
+        {
+          "ref_pin": "U4.7",
+          "expected": "GATE_RAW",
+          "actual": "GATE_RAW",
+          "pass": true
+        },
+        {
+          "ref_pin": "Q2.1",
+          "expected": "GATE",
+          "actual": "GATE",
+          "pass": true
+        },
+        {
+          "ref_pin": "Q2.2",
+          "expected": "MOTOR_SW",
+          "actual": "MOTOR_SW",
+          "pass": true
+        },
+        {
+          "ref_pin": "Q2.3",
+          "expected": "GND",
+          "actual": "GND",
+          "pass": true
+        },
+        {
+          "ref_pin": "D2.1",
+          "expected": "5V",
+          "actual": "5V",
+          "pass": true
+        },
+        {
+          "ref_pin": "D2.2",
+          "expected": "MOTOR_SW",
+          "actual": "MOTOR_SW",
+          "pass": true
+        },
+        {
+          "ref_pin": "J14.1",
+          "expected": "5V",
+          "actual": "5V",
+          "pass": true
+        },
+        {
+          "ref_pin": "J14.2",
+          "expected": "MOTOR_SW",
+          "actual": "MOTOR_SW",
+          "pass": true
+        }
+      ]
+    },
+    "rails": {
+      "total": 11,
+      "passed": 11,
+      "items": [
+        {
+          "ref_pin": "J3.1",
+          "expected": "VIN",
+          "actual": "VIN",
+          "pass": true
+        },
+        {
+          "ref_pin": "F1.1",
+          "expected": "VIN",
+          "actual": "VIN",
+          "pass": true
+        },
+        {
+          "ref_pin": "F1.2",
+          "expected": "VIN_F",
+          "actual": "VIN_F",
+          "pass": true
+        },
+        {
+          "ref_pin": "D1.1",
+          "expected": "VIN_F",
+          "actual": "VIN_F",
+          "pass": true
+        },
+        {
+          "ref_pin": "D1.2",
+          "expected": "GND",
+          "actual": "GND",
+          "pass": true
+        },
+        {
+          "ref_pin": "J4.1",
+          "expected": "VIN_F",
+          "actual": "VIN_F",
+          "pass": true
+        },
+        {
+          "ref_pin": "J4.2",
+          "expected": "GND",
+          "actual": "GND",
+          "pass": true
+        },
+        {
+          "ref_pin": "J4.3",
+          "expected": "5V",
+          "actual": "5V",
+          "pass": true
+        },
+        {
+          "ref_pin": "J4.4",
+          "expected": "GND",
+          "actual": "GND",
+          "pass": true
+        },
+        {
+          "ref_pin": "J5.1",
+          "expected": "5V",
+          "actual": "5V",
+          "pass": true
+        },
+        {
+          "ref_pin": "J5.2",
+          "expected": "5V_CORE",
+          "actual": "5V_CORE",
+          "pass": true
+        }
+      ]
+    },
+    "audio": {
+      "total": 8,
+      "passed": 8,
+      "items": [
+        {
+          "ref_pin": "U1.2",
+          "expected": "DF_RX_IN",
+          "actual": "DF_RX_IN",
+          "pass": true
+        },
+        {
+          "ref_pin": "U1.3",
+          "expected": "DF_RX",
+          "actual": "DF_RX",
+          "pass": true
+        },
+        {
+          "ref_pin": "R2.1",
+          "expected": "DF_TX",
+          "actual": "DF_TX",
+          "pass": true
+        },
+        {
+          "ref_pin": "R2.2",
+          "expected": "DF_RX_IN",
+          "actual": "DF_RX_IN",
+          "pass": true
+        },
+        {
+          "ref_pin": "U1.6",
+          "expected": "SPK_N",
+          "actual": "SPK_N",
+          "pass": true
+        },
+        {
+          "ref_pin": "U1.8",
+          "expected": "SPK_P",
+          "actual": "SPK_P",
+          "pass": true
+        },
+        {
+          "ref_pin": "J11.1",
+          "expected": "SPK_P",
+          "actual": "SPK_P",
+          "pass": true
+        },
+        {
+          "ref_pin": "J11.2",
+          "expected": "SPK_N",
+          "actual": "SPK_N",
+          "pass": true
+        }
+      ]
+    }
+  },
+  "computed": {
+    "pcf8574_i2c_7bit": "0x20 (non-A variant)",
+    "aht20_i2c_7bit": "0x38",
+    "bus_max_hz": 100000,
+    "scl_pullup_ohm": 3197.3,
+    "sda_pullup_ohm": 4700,
+    "scl_pullup_low_current_mA_at_3p3V_ideal": 1.032
+  }
+}
