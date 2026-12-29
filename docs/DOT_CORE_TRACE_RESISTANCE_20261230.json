@@ -1,0 +1,3041 @@
+{
+  "source_sha256": "a463060dd48e847dc767b1d8e108f0702252f338eb7548b52893123a445945a6",
+  "counts": {
+    "line": 466,
+    "via": 21,
+    "pad": 184
+  },
+  "assumptions": "Copper rho 0.01724 mOhm mm at 20C, alpha 0.00393/K. Shortest resistance trace-only centerline paths. Ideal zero-resistance plated pads and NORMAL vias, pad center joins only. Pours, overlaps, parallel branches, contact and component resistance not solved. Disconnected means no path in this model, not PCB open.",
+  "net_summary": {
+    "VIN": {
+      "line_count": 2,
+      "via_count": 0,
+      "pad_count": 2,
+      "length_mm": 10.4731,
+      "min_width_mm": 2.51,
+      "max_width_mm": 2.51
+    },
+    "VIN_F": {
+      "line_count": 6,
+      "via_count": 0,
+      "pad_count": 3,
+      "length_mm": 33.3969,
+      "min_width_mm": 2.51,
+      "max_width_mm": 2.51
+    },
+    "5V": {
+      "line_count": 77,
+      "via_count": 1,
+      "pad_count": 20,
+      "length_mm": 310.945,
+      "min_width_mm": 1.4986,
+      "max_width_mm": 2.51
+    },
+    "5V_CORE": {
+      "line_count": 16,
+      "via_count": 2,
+      "pad_count": 3,
+      "length_mm": 92.9652,
+      "min_width_mm": 0.8001,
+      "max_width_mm": 0.8001
+    },
+    "MOTOR_SW": {
+      "line_count": 15,
+      "via_count": 1,
+      "pad_count": 3,
+      "length_mm": 52.896,
+      "min_width_mm": 1.999,
+      "max_width_mm": 2.51
+    },
+    "GND": {
+      "line_count": 116,
+      "via_count": 0,
+      "pad_count": 46,
+      "length_mm": 466.1735,
+      "min_width_mm": 1.0008,
+      "max_width_mm": 1.0008
+    }
+  },
+  "routes": [
+    {
+      "net": "VIN",
+      "src": "J3.1",
+      "dst": "F1.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 2.0553,
+          "r_35um_60C_mohm": 2.3784,
+          "r_18um_60C_mohm": 4.6246,
+          "length_mm": 10.4731,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 0
+        },
+        {
+          "r_35um_20C_mohm": 2.0553,
+          "r_35um_60C_mohm": 2.3784,
+          "r_18um_60C_mohm": 4.6246,
+          "length_mm": 10.4731,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 0
+        },
+        {
+          "r_35um_20C_mohm": 2.0553,
+          "r_35um_60C_mohm": 2.3784,
+          "r_18um_60C_mohm": 4.6246,
+          "length_mm": 10.4731,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 0
+        }
+      ]
+    },
+    {
+      "net": "VIN_F",
+      "src": "F1.2",
+      "dst": "J4.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 1.9517,
+          "r_35um_60C_mohm": 2.2585,
+          "r_18um_60C_mohm": 4.3916,
+          "length_mm": 9.9454,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 0
+        },
+        {
+          "r_35um_20C_mohm": 1.9517,
+          "r_35um_60C_mohm": 2.2585,
+          "r_18um_60C_mohm": 4.3916,
+          "length_mm": 9.9454,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 0
+        },
+        {
+          "r_35um_20C_mohm": 1.9517,
+          "r_35um_60C_mohm": 2.2585,
+          "r_18um_60C_mohm": 4.3916,
+          "length_mm": 9.9454,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 0
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "C2.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 2.3959,
+          "r_35um_60C_mohm": 2.7725,
+          "r_18um_60C_mohm": 5.391,
+          "length_mm": 12.2088,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 2.3959,
+          "r_35um_60C_mohm": 2.7725,
+          "r_18um_60C_mohm": 5.391,
+          "length_mm": 12.2088,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 2.3959,
+          "r_35um_60C_mohm": 2.7725,
+          "r_18um_60C_mohm": 5.391,
+          "length_mm": 12.2088,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "C3.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 2.7489,
+          "r_35um_60C_mohm": 3.181,
+          "r_18um_60C_mohm": 6.1853,
+          "length_mm": 13.997,
+          "min_width_mm": 2.4994,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 2.7489,
+          "r_35um_60C_mohm": 3.181,
+          "r_18um_60C_mohm": 6.1853,
+          "length_mm": 13.997,
+          "min_width_mm": 2.4994,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 2.7489,
+          "r_35um_60C_mohm": 3.181,
+          "r_18um_60C_mohm": 6.1853,
+          "length_mm": 13.997,
+          "min_width_mm": 2.4994,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "C4.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 6.7545,
+          "r_35um_60C_mohm": 7.8163,
+          "r_18um_60C_mohm": 15.1983,
+          "length_mm": 34.4189,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 6.7545,
+          "r_35um_60C_mohm": 7.8163,
+          "r_18um_60C_mohm": 15.1983,
+          "length_mm": 34.4189,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 6.7545,
+          "r_35um_60C_mohm": 7.8163,
+          "r_18um_60C_mohm": 15.1983,
+          "length_mm": 34.4189,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "C5.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 6.597,
+          "r_35um_60C_mohm": 7.634,
+          "r_18um_60C_mohm": 14.8439,
+          "length_mm": 33.6162,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 6.597,
+          "r_35um_60C_mohm": 7.634,
+          "r_18um_60C_mohm": 14.8439,
+          "length_mm": 33.6162,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 6.597,
+          "r_35um_60C_mohm": 7.634,
+          "r_18um_60C_mohm": 14.8439,
+          "length_mm": 33.6162,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "C7.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 9.6975,
+          "r_35um_60C_mohm": 11.2219,
+          "r_18um_60C_mohm": 21.8204,
+          "length_mm": 49.4156,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 9.6975,
+          "r_35um_60C_mohm": 11.2219,
+          "r_18um_60C_mohm": 21.8204,
+          "length_mm": 49.4156,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 9.6975,
+          "r_35um_60C_mohm": 11.2219,
+          "r_18um_60C_mohm": 21.8204,
+          "length_mm": 49.4156,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "C8.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 14.8114,
+          "r_35um_60C_mohm": 17.1397,
+          "r_18um_60C_mohm": 33.3273,
+          "length_mm": 75.4746,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 14.8114,
+          "r_35um_60C_mohm": 17.1397,
+          "r_18um_60C_mohm": 33.3273,
+          "length_mm": 75.4746,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 14.8114,
+          "r_35um_60C_mohm": 17.1397,
+          "r_18um_60C_mohm": 33.3273,
+          "length_mm": 75.4746,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "C9.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 18.2177,
+          "r_35um_60C_mohm": 21.0815,
+          "r_18um_60C_mohm": 40.9918,
+          "length_mm": 92.832,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 18.2177,
+          "r_35um_60C_mohm": 21.0815,
+          "r_18um_60C_mohm": 40.9918,
+          "length_mm": 92.832,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 18.2124,
+          "r_35um_60C_mohm": 21.0754,
+          "r_18um_60C_mohm": 40.9799,
+          "length_mm": 92.805,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "D2.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 19.4044,
+          "r_35um_60C_mohm": 22.4548,
+          "r_18um_60C_mohm": 43.662,
+          "length_mm": 98.8791,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 19.4044,
+          "r_35um_60C_mohm": 22.4548,
+          "r_18um_60C_mohm": 43.662,
+          "length_mm": 98.8791,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 19.4044,
+          "r_35um_60C_mohm": 22.4548,
+          "r_18um_60C_mohm": 43.662,
+          "length_mm": 98.8791,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "J12.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 21.6209,
+          "r_35um_60C_mohm": 25.0197,
+          "r_18um_60C_mohm": 48.6495,
+          "length_mm": 110.174,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 21.6209,
+          "r_35um_60C_mohm": 25.0197,
+          "r_18um_60C_mohm": 48.6495,
+          "length_mm": 110.174,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 21.6209,
+          "r_35um_60C_mohm": 25.0197,
+          "r_18um_60C_mohm": 48.6495,
+          "length_mm": 110.174,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "J13.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 8.8623,
+          "r_35um_60C_mohm": 10.2554,
+          "r_18um_60C_mohm": 19.9411,
+          "length_mm": 45.1596,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 8.8623,
+          "r_35um_60C_mohm": 10.2554,
+          "r_18um_60C_mohm": 19.9411,
+          "length_mm": 45.1596,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 8.8623,
+          "r_35um_60C_mohm": 10.2554,
+          "r_18um_60C_mohm": 19.9411,
+          "length_mm": 45.1596,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "J14.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 21.3249,
+          "r_35um_60C_mohm": 24.6772,
+          "r_18um_60C_mohm": 47.9835,
+          "length_mm": 108.6657,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 21.3249,
+          "r_35um_60C_mohm": 24.6772,
+          "r_18um_60C_mohm": 47.9835,
+          "length_mm": 108.6657,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 21.3249,
+          "r_35um_60C_mohm": 24.6772,
+          "r_18um_60C_mohm": 47.9835,
+          "length_mm": 108.6657,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "J5.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        null,
+        {
+          "r_35um_20C_mohm": 27.563,
+          "r_35um_60C_mohm": 31.8959,
+          "r_18um_60C_mohm": 62.0198,
+          "length_mm": 140.453,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 27.563,
+          "r_35um_60C_mohm": 31.8959,
+          "r_18um_60C_mohm": 62.0198,
+          "length_mm": 140.453,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "J6.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 26.191,
+          "r_35um_60C_mohm": 30.3082,
+          "r_18um_60C_mohm": 58.9326,
+          "length_mm": 133.4616,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 26.191,
+          "r_35um_60C_mohm": 30.3082,
+          "r_18um_60C_mohm": 58.9326,
+          "length_mm": 133.4616,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 26.191,
+          "r_35um_60C_mohm": 30.3082,
+          "r_18um_60C_mohm": 58.9326,
+          "length_mm": 133.4616,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "R7.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 17.2838,
+          "r_35um_60C_mohm": 20.0008,
+          "r_18um_60C_mohm": 38.8904,
+          "length_mm": 88.073,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 17.2838,
+          "r_35um_60C_mohm": 20.0008,
+          "r_18um_60C_mohm": 38.8904,
+          "length_mm": 88.073,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 17.2838,
+          "r_35um_60C_mohm": 20.0008,
+          "r_18um_60C_mohm": 38.8904,
+          "length_mm": 88.073,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "U1.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 12.7963,
+          "r_35um_60C_mohm": 14.8078,
+          "r_18um_60C_mohm": 28.793,
+          "length_mm": 65.189,
+          "min_width_mm": 2.4994,
+          "ideal_via_crossings": 1,
+          "ideal_pth_crossings": 3
+        },
+        {
+          "r_35um_20C_mohm": 12.7963,
+          "r_35um_60C_mohm": 14.8078,
+          "r_18um_60C_mohm": 28.793,
+          "length_mm": 65.189,
+          "min_width_mm": 2.4994,
+          "ideal_via_crossings": 1,
+          "ideal_pth_crossings": 3
+        },
+        {
+          "r_35um_20C_mohm": 12.7963,
+          "r_35um_60C_mohm": 14.8078,
+          "r_18um_60C_mohm": 28.793,
+          "length_mm": 65.189,
+          "min_width_mm": 2.4994,
+          "ideal_via_crossings": 1,
+          "ideal_pth_crossings": 3
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "U3.10",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 19.9124,
+          "r_35um_60C_mohm": 23.0427,
+          "r_18um_60C_mohm": 44.8052,
+          "length_mm": 101.1456,
+          "min_width_mm": 1.4986,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 19.9124,
+          "r_35um_60C_mohm": 23.0427,
+          "r_18um_60C_mohm": 44.8052,
+          "length_mm": 101.1456,
+          "min_width_mm": 1.4986,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 19.9072,
+          "r_35um_60C_mohm": 23.0366,
+          "r_18um_60C_mohm": 44.7933,
+          "length_mm": 101.1186,
+          "min_width_mm": 1.4986,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "U3.13",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 16.198,
+          "r_35um_60C_mohm": 18.7443,
+          "r_18um_60C_mohm": 36.4473,
+          "length_mm": 82.5403,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 16.198,
+          "r_35um_60C_mohm": 18.7443,
+          "r_18um_60C_mohm": 36.4473,
+          "length_mm": 82.5403,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 16.198,
+          "r_35um_60C_mohm": 18.7443,
+          "r_18um_60C_mohm": 36.4473,
+          "length_mm": 82.5403,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "U3.14",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 15.6996,
+          "r_35um_60C_mohm": 18.1675,
+          "r_18um_60C_mohm": 35.3257,
+          "length_mm": 80.0003,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 15.6996,
+          "r_35um_60C_mohm": 18.1675,
+          "r_18um_60C_mohm": 35.3257,
+          "length_mm": 80.0003,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 15.6996,
+          "r_35um_60C_mohm": 18.1675,
+          "r_18um_60C_mohm": 35.3257,
+          "length_mm": 80.0003,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        }
+      ]
+    },
+    {
+      "net": "5V",
+      "src": "J4.3",
+      "dst": "U4.6",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 14.1728,
+          "r_35um_60C_mohm": 16.4007,
+          "r_18um_60C_mohm": 31.8903,
+          "length_mm": 72.2202,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 14.1728,
+          "r_35um_60C_mohm": 16.4007,
+          "r_18um_60C_mohm": 31.8903,
+          "length_mm": 72.2202,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 14.1728,
+          "r_35um_60C_mohm": 16.4007,
+          "r_18um_60C_mohm": 31.8903,
+          "length_mm": 72.2202,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        }
+      ]
+    },
+    {
+      "net": "5V_CORE",
+      "src": "J5.2",
+      "dst": "J1.16",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 45.6391,
+          "r_35um_60C_mohm": 52.8135,
+          "r_18um_60C_mohm": 102.693,
+          "length_mm": 74.1331,
+          "min_width_mm": 0.8001,
+          "ideal_via_crossings": 2,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 45.6391,
+          "r_35um_60C_mohm": 52.8135,
+          "r_18um_60C_mohm": 102.693,
+          "length_mm": 74.1331,
+          "min_width_mm": 0.8001,
+          "ideal_via_crossings": 2,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 45.6391,
+          "r_35um_60C_mohm": 52.8135,
+          "r_18um_60C_mohm": 102.693,
+          "length_mm": 74.1331,
+          "min_width_mm": 0.8001,
+          "ideal_via_crossings": 2,
+          "ideal_pth_crossings": 2
+        }
+      ]
+    },
+    {
+      "net": "5V_CORE",
+      "src": "J5.2",
+      "dst": "J2.15",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 57.2328,
+          "r_35um_60C_mohm": 66.2298,
+          "r_18um_60C_mohm": 128.7802,
+          "length_mm": 92.9652,
+          "min_width_mm": 0.8001,
+          "ideal_via_crossings": 2,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 57.2328,
+          "r_35um_60C_mohm": 66.2298,
+          "r_18um_60C_mohm": 128.7802,
+          "length_mm": 92.9652,
+          "min_width_mm": 0.8001,
+          "ideal_via_crossings": 2,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 57.2328,
+          "r_35um_60C_mohm": 66.2298,
+          "r_18um_60C_mohm": 128.7802,
+          "length_mm": 92.9652,
+          "min_width_mm": 0.8001,
+          "ideal_via_crossings": 2,
+          "ideal_pth_crossings": 2
+        }
+      ]
+    },
+    {
+      "net": "MOTOR_SW",
+      "src": "J14.2",
+      "dst": "D2.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 6.3662,
+          "r_35um_60C_mohm": 7.367,
+          "r_18um_60C_mohm": 14.3246,
+          "length_mm": 32.4403,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 0
+        },
+        {
+          "r_35um_20C_mohm": 6.3662,
+          "r_35um_60C_mohm": 7.367,
+          "r_18um_60C_mohm": 14.3246,
+          "length_mm": 32.4403,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 0
+        },
+        {
+          "r_35um_20C_mohm": 6.3662,
+          "r_35um_60C_mohm": 7.367,
+          "r_18um_60C_mohm": 14.3246,
+          "length_mm": 32.4403,
+          "min_width_mm": 2.51,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 0
+        }
+      ]
+    },
+    {
+      "net": "MOTOR_SW",
+      "src": "J14.2",
+      "dst": "Q2.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 6.0005,
+          "r_35um_60C_mohm": 6.9438,
+          "r_18um_60C_mohm": 13.5018,
+          "length_mm": 29.8752,
+          "min_width_mm": 1.999,
+          "ideal_via_crossings": 1,
+          "ideal_pth_crossings": 1
+        },
+        {
+          "r_35um_20C_mohm": 6.0005,
+          "r_35um_60C_mohm": 6.9438,
+          "r_18um_60C_mohm": 13.5018,
+          "length_mm": 29.8752,
+          "min_width_mm": 1.999,
+          "ideal_via_crossings": 1,
+          "ideal_pth_crossings": 1
+        },
+        {
+          "r_35um_20C_mohm": 6.0005,
+          "r_35um_60C_mohm": 6.9438,
+          "r_18um_60C_mohm": 13.5018,
+          "length_mm": 29.8752,
+          "min_width_mm": 1.999,
+          "ideal_via_crossings": 1,
+          "ideal_pth_crossings": 1
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "C1.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 73.1921,
+          "r_35um_60C_mohm": 84.6979,
+          "r_18um_60C_mohm": 164.6904,
+          "length_mm": 148.7049,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 73.1921,
+          "r_35um_60C_mohm": 84.6979,
+          "r_18um_60C_mohm": 164.6904,
+          "length_mm": 148.7049,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 73.1921,
+          "r_35um_60C_mohm": 84.6979,
+          "r_18um_60C_mohm": 164.6904,
+          "length_mm": 148.7049,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "C2.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 27.6711,
+          "r_35um_60C_mohm": 32.021,
+          "r_18um_60C_mohm": 62.2631,
+          "length_mm": 56.2196,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 27.6711,
+          "r_35um_60C_mohm": 32.021,
+          "r_18um_60C_mohm": 62.2631,
+          "length_mm": 56.2196,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 27.6711,
+          "r_35um_60C_mohm": 32.021,
+          "r_18um_60C_mohm": 62.2631,
+          "length_mm": 56.2196,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "C3.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 16.548,
+          "r_35um_60C_mohm": 19.1494,
+          "r_18um_60C_mohm": 37.2349,
+          "length_mm": 33.6207,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 16.548,
+          "r_35um_60C_mohm": 19.1494,
+          "r_18um_60C_mohm": 37.2349,
+          "length_mm": 33.6207,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 16.548,
+          "r_35um_60C_mohm": 19.1494,
+          "r_18um_60C_mohm": 37.2349,
+          "length_mm": 33.6207,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "C4.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 4.4807,
+          "r_35um_60C_mohm": 5.185,
+          "r_18um_60C_mohm": 10.082,
+          "length_mm": 9.1034,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 4.4807,
+          "r_35um_60C_mohm": 5.185,
+          "r_18um_60C_mohm": 10.082,
+          "length_mm": 9.1034,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 4.4807,
+          "r_35um_60C_mohm": 5.185,
+          "r_18um_60C_mohm": 10.082,
+          "length_mm": 9.1034,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "C5.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 44.2826,
+          "r_35um_60C_mohm": 51.2438,
+          "r_18um_60C_mohm": 99.6408,
+          "length_mm": 89.9692,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 44.2826,
+          "r_35um_60C_mohm": 51.2438,
+          "r_18um_60C_mohm": 99.6408,
+          "length_mm": 89.9692,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 44.2826,
+          "r_35um_60C_mohm": 51.2438,
+          "r_18um_60C_mohm": 99.6408,
+          "length_mm": 89.9692,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "C6.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 65.6876,
+          "r_35um_60C_mohm": 76.0137,
+          "r_18um_60C_mohm": 147.8045,
+          "length_mm": 133.4579,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 65.6876,
+          "r_35um_60C_mohm": 76.0137,
+          "r_18um_60C_mohm": 147.8045,
+          "length_mm": 133.4579,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 65.6876,
+          "r_35um_60C_mohm": 76.0137,
+          "r_18um_60C_mohm": 147.8045,
+          "length_mm": 133.4579,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "C7.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 38.6945,
+          "r_35um_60C_mohm": 44.7773,
+          "r_18um_60C_mohm": 87.0669,
+          "length_mm": 78.6158,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 38.6945,
+          "r_35um_60C_mohm": 44.7773,
+          "r_18um_60C_mohm": 87.0669,
+          "length_mm": 78.6158,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 38.6945,
+          "r_35um_60C_mohm": 44.7773,
+          "r_18um_60C_mohm": 87.0669,
+          "length_mm": 78.6158,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "C8.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 71.9021,
+          "r_35um_60C_mohm": 83.2051,
+          "r_18um_60C_mohm": 161.7876,
+          "length_mm": 146.0838,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 71.9021,
+          "r_35um_60C_mohm": 83.2051,
+          "r_18um_60C_mohm": 161.7876,
+          "length_mm": 146.0838,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 71.9021,
+          "r_35um_60C_mohm": 83.2051,
+          "r_18um_60C_mohm": 161.7876,
+          "length_mm": 146.0838,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "C9.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 79.5975,
+          "r_35um_60C_mohm": 92.1102,
+          "r_18um_60C_mohm": 179.1032,
+          "length_mm": 161.7186,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 79.5975,
+          "r_35um_60C_mohm": 92.1102,
+          "r_18um_60C_mohm": 179.1032,
+          "length_mm": 161.7186,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 79.5975,
+          "r_35um_60C_mohm": 92.1102,
+          "r_18um_60C_mohm": 179.1032,
+          "length_mm": 161.7186,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "D1.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 47.3029,
+          "r_35um_60C_mohm": 54.7389,
+          "r_18um_60C_mohm": 106.4367,
+          "length_mm": 96.1055,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 47.3029,
+          "r_35um_60C_mohm": 54.7389,
+          "r_18um_60C_mohm": 106.4367,
+          "length_mm": 96.1055,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 47.3029,
+          "r_35um_60C_mohm": 54.7389,
+          "r_18um_60C_mohm": 106.4367,
+          "length_mm": 96.1055,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "J1.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 61.2454,
+          "r_35um_60C_mohm": 70.8732,
+          "r_18um_60C_mohm": 137.809,
+          "length_mm": 124.4326,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 61.2454,
+          "r_35um_60C_mohm": 70.8732,
+          "r_18um_60C_mohm": 137.809,
+          "length_mm": 124.4326,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 61.2454,
+          "r_35um_60C_mohm": 70.8732,
+          "r_18um_60C_mohm": 137.809,
+          "length_mm": 124.4326,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "J1.14",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 58.4969,
+          "r_35um_60C_mohm": 67.6926,
+          "r_18um_60C_mohm": 131.6246,
+          "length_mm": 118.8485,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 58.4969,
+          "r_35um_60C_mohm": 67.6926,
+          "r_18um_60C_mohm": 131.6246,
+          "length_mm": 118.8485,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 58.4969,
+          "r_35um_60C_mohm": 67.6926,
+          "r_18um_60C_mohm": 131.6246,
+          "length_mm": 118.8485,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "J1.7",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 46.6858,
+          "r_35um_60C_mohm": 54.0248,
+          "r_18um_60C_mohm": 105.0482,
+          "length_mm": 94.8518,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 46.6858,
+          "r_35um_60C_mohm": 54.0248,
+          "r_18um_60C_mohm": 105.0482,
+          "length_mm": 94.8518,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 46.6858,
+          "r_35um_60C_mohm": 54.0248,
+          "r_18um_60C_mohm": 105.0482,
+          "length_mm": 94.8518,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "J10.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 33.2034,
+          "r_35um_60C_mohm": 38.423,
+          "r_18um_60C_mohm": 74.7114,
+          "length_mm": 67.4596,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 33.2034,
+          "r_35um_60C_mohm": 38.423,
+          "r_18um_60C_mohm": 74.7114,
+          "length_mm": 67.4596,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 33.2034,
+          "r_35um_60C_mohm": 38.423,
+          "r_18um_60C_mohm": 74.7114,
+          "length_mm": 67.4596,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "J12.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 51.9126,
+          "r_35um_60C_mohm": 60.0733,
+          "r_18um_60C_mohm": 116.8091,
+          "length_mm": 105.4711,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 51.9126,
+          "r_35um_60C_mohm": 60.0733,
+          "r_18um_60C_mohm": 116.8091,
+          "length_mm": 105.4711,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 51.9126,
+          "r_35um_60C_mohm": 60.0733,
+          "r_18um_60C_mohm": 116.8091,
+          "length_mm": 105.4711,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "J13.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 22.9202,
+          "r_35um_60C_mohm": 26.5233,
+          "r_18um_60C_mohm": 51.573,
+          "length_mm": 46.5671,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 22.9202,
+          "r_35um_60C_mohm": 26.5233,
+          "r_18um_60C_mohm": 51.573,
+          "length_mm": 46.5671,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 22.9202,
+          "r_35um_60C_mohm": 26.5233,
+          "r_18um_60C_mohm": 51.573,
+          "length_mm": 46.5671,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "J2.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 52.0666,
+          "r_35um_60C_mohm": 60.2514,
+          "r_18um_60C_mohm": 117.1556,
+          "length_mm": 105.7839,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 52.0666,
+          "r_35um_60C_mohm": 60.2514,
+          "r_18um_60C_mohm": 117.1556,
+          "length_mm": 105.7839,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 52.0666,
+          "r_35um_60C_mohm": 60.2514,
+          "r_18um_60C_mohm": 117.1556,
+          "length_mm": 105.7839,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "J2.16",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 15.3424,
+          "r_35um_60C_mohm": 17.7542,
+          "r_18um_60C_mohm": 34.5221,
+          "length_mm": 31.1712,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 15.3424,
+          "r_35um_60C_mohm": 17.7542,
+          "r_18um_60C_mohm": 34.5221,
+          "length_mm": 31.1712,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 15.3424,
+          "r_35um_60C_mohm": 17.7542,
+          "r_18um_60C_mohm": 34.5221,
+          "length_mm": 31.1712,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "J2.9",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 36.8988,
+          "r_35um_60C_mohm": 42.6993,
+          "r_18um_60C_mohm": 83.0265,
+          "length_mm": 74.9676,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 36.8988,
+          "r_35um_60C_mohm": 42.6993,
+          "r_18um_60C_mohm": 83.0265,
+          "length_mm": 74.9676,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 36.8988,
+          "r_35um_60C_mohm": 42.6993,
+          "r_18um_60C_mohm": 83.0265,
+          "length_mm": 74.9676,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "J4.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 21.458,
+          "r_35um_60C_mohm": 24.8312,
+          "r_18um_60C_mohm": 48.2828,
+          "length_mm": 43.5963,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 21.458,
+          "r_35um_60C_mohm": 24.8312,
+          "r_18um_60C_mohm": 48.2828,
+          "length_mm": 43.5963,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 21.458,
+          "r_35um_60C_mohm": 24.8312,
+          "r_18um_60C_mohm": 48.2828,
+          "length_mm": 43.5963,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "J4.4",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 31.4817,
+          "r_35um_60C_mohm": 36.4306,
+          "r_18um_60C_mohm": 70.8372,
+          "length_mm": 63.9615,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 31.4817,
+          "r_35um_60C_mohm": 36.4306,
+          "r_18um_60C_mohm": 70.8372,
+          "length_mm": 63.9615,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        },
+        {
+          "r_35um_20C_mohm": 31.4817,
+          "r_35um_60C_mohm": 36.4306,
+          "r_18um_60C_mohm": 70.8372,
+          "length_mm": 63.9615,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 4
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "J6.3",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 67.6932,
+          "r_35um_60C_mohm": 78.3345,
+          "r_18um_60C_mohm": 152.3172,
+          "length_mm": 137.5326,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 67.6932,
+          "r_35um_60C_mohm": 78.3345,
+          "r_18um_60C_mohm": 152.3172,
+          "length_mm": 137.5326,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 67.6932,
+          "r_35um_60C_mohm": 78.3345,
+          "r_18um_60C_mohm": 152.3172,
+          "length_mm": 137.5326,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "J7.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 51.5775,
+          "r_35um_60C_mohm": 59.6854,
+          "r_18um_60C_mohm": 116.055,
+          "length_mm": 104.7902,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 51.5775,
+          "r_35um_60C_mohm": 59.6854,
+          "r_18um_60C_mohm": 116.055,
+          "length_mm": 104.7902,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 51.5775,
+          "r_35um_60C_mohm": 59.6854,
+          "r_18um_60C_mohm": 116.055,
+          "length_mm": 104.7902,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "J8.3",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 66.1749,
+          "r_35um_60C_mohm": 76.5776,
+          "r_18um_60C_mohm": 148.9009,
+          "length_mm": 134.4479,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 66.1749,
+          "r_35um_60C_mohm": 76.5776,
+          "r_18um_60C_mohm": 148.9009,
+          "length_mm": 134.4479,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 66.1749,
+          "r_35um_60C_mohm": 76.5776,
+          "r_18um_60C_mohm": 148.9009,
+          "length_mm": 134.4479,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "J9.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 51.1239,
+          "r_35um_60C_mohm": 59.1606,
+          "r_18um_60C_mohm": 115.0346,
+          "length_mm": 103.8688,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 51.1239,
+          "r_35um_60C_mohm": 59.1606,
+          "r_18um_60C_mohm": 115.0346,
+          "length_mm": 103.8688,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 51.1239,
+          "r_35um_60C_mohm": 59.1606,
+          "r_18um_60C_mohm": 115.0346,
+          "length_mm": 103.8688,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "Q1.3",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 47.5831,
+          "r_35um_60C_mohm": 55.0631,
+          "r_18um_60C_mohm": 107.0672,
+          "length_mm": 96.6748,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 47.5831,
+          "r_35um_60C_mohm": 55.0631,
+          "r_18um_60C_mohm": 107.0672,
+          "length_mm": 96.6748,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 47.5831,
+          "r_35um_60C_mohm": 55.0631,
+          "r_18um_60C_mohm": 107.0672,
+          "length_mm": 96.6748,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "Q2.3",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 47.1512,
+          "r_35um_60C_mohm": 54.5633,
+          "r_18um_60C_mohm": 106.0954,
+          "length_mm": 95.7973,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 47.1512,
+          "r_35um_60C_mohm": 54.5633,
+          "r_18um_60C_mohm": 106.0954,
+          "length_mm": 95.7973,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 47.1512,
+          "r_35um_60C_mohm": 54.5633,
+          "r_18um_60C_mohm": 106.0954,
+          "length_mm": 95.7973,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "R1.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 73.4033,
+          "r_35um_60C_mohm": 84.9423,
+          "r_18um_60C_mohm": 165.1657,
+          "length_mm": 149.134,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 73.4033,
+          "r_35um_60C_mohm": 84.9423,
+          "r_18um_60C_mohm": 165.1657,
+          "length_mm": 149.134,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 73.4033,
+          "r_35um_60C_mohm": 84.9423,
+          "r_18um_60C_mohm": 165.1657,
+          "length_mm": 149.134,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "R11.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 34.5483,
+          "r_35um_60C_mohm": 39.9792,
+          "r_18um_60C_mohm": 77.7374,
+          "length_mm": 70.1919,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 34.5483,
+          "r_35um_60C_mohm": 39.9792,
+          "r_18um_60C_mohm": 77.7374,
+          "length_mm": 70.1919,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 34.5483,
+          "r_35um_60C_mohm": 39.9792,
+          "r_18um_60C_mohm": 77.7374,
+          "length_mm": 70.1919,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "R12.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 54.2149,
+          "r_35um_60C_mohm": 62.7374,
+          "r_18um_60C_mohm": 121.9895,
+          "length_mm": 110.1486,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 54.2149,
+          "r_35um_60C_mohm": 62.7374,
+          "r_18um_60C_mohm": 121.9895,
+          "length_mm": 110.1486,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 54.2149,
+          "r_35um_60C_mohm": 62.7374,
+          "r_18um_60C_mohm": 121.9895,
+          "length_mm": 110.1486,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "R15.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 76.025,
+          "r_35um_60C_mohm": 87.9761,
+          "r_18um_60C_mohm": 171.0646,
+          "length_mm": 154.4603,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 10
+        },
+        {
+          "r_35um_20C_mohm": 76.025,
+          "r_35um_60C_mohm": 87.9761,
+          "r_18um_60C_mohm": 171.0646,
+          "length_mm": 154.4603,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 10
+        },
+        {
+          "r_35um_20C_mohm": 76.025,
+          "r_35um_60C_mohm": 87.9761,
+          "r_18um_60C_mohm": 171.0646,
+          "length_mm": 154.4603,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 10
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "R16.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 71.0983,
+          "r_35um_60C_mohm": 82.2749,
+          "r_18um_60C_mohm": 159.979,
+          "length_mm": 144.4507,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 10
+        },
+        {
+          "r_35um_20C_mohm": 71.0983,
+          "r_35um_60C_mohm": 82.2749,
+          "r_18um_60C_mohm": 159.979,
+          "length_mm": 144.4507,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 10
+        },
+        {
+          "r_35um_20C_mohm": 71.0983,
+          "r_35um_60C_mohm": 82.2749,
+          "r_18um_60C_mohm": 159.979,
+          "length_mm": 144.4507,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 10
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "R17.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 12.4173,
+          "r_35um_60C_mohm": 14.3693,
+          "r_18um_60C_mohm": 27.9403,
+          "length_mm": 25.2283,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 12.4173,
+          "r_35um_60C_mohm": 14.3693,
+          "r_18um_60C_mohm": 27.9403,
+          "length_mm": 25.2283,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        },
+        {
+          "r_35um_20C_mohm": 12.4173,
+          "r_35um_60C_mohm": 14.3693,
+          "r_18um_60C_mohm": 27.9403,
+          "length_mm": 25.2283,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 2
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "R9.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 51.0818,
+          "r_35um_60C_mohm": 59.1119,
+          "r_18um_60C_mohm": 114.9397,
+          "length_mm": 103.7832,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 51.0818,
+          "r_35um_60C_mohm": 59.1119,
+          "r_18um_60C_mohm": 114.9397,
+          "length_mm": 103.7832,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 51.0818,
+          "r_35um_60C_mohm": 59.1119,
+          "r_18um_60C_mohm": 114.9397,
+          "length_mm": 103.7832,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "U1.10",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 46.8922,
+          "r_35um_60C_mohm": 54.2637,
+          "r_18um_60C_mohm": 105.5128,
+          "length_mm": 95.2712,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 46.8922,
+          "r_35um_60C_mohm": 54.2637,
+          "r_18um_60C_mohm": 105.5128,
+          "length_mm": 95.2712,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 46.8922,
+          "r_35um_60C_mohm": 54.2637,
+          "r_18um_60C_mohm": 105.5128,
+          "length_mm": 95.2712,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "U1.7",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 56.0257,
+          "r_35um_60C_mohm": 64.8329,
+          "r_18um_60C_mohm": 126.064,
+          "length_mm": 113.8277,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 56.0257,
+          "r_35um_60C_mohm": 64.8329,
+          "r_18um_60C_mohm": 126.064,
+          "length_mm": 113.8277,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 56.0257,
+          "r_35um_60C_mohm": 64.8329,
+          "r_18um_60C_mohm": 126.064,
+          "length_mm": 113.8277,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "U2.1",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 28.646,
+          "r_35um_60C_mohm": 33.1491,
+          "r_18um_60C_mohm": 64.4566,
+          "length_mm": 58.2001,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 28.646,
+          "r_35um_60C_mohm": 33.1491,
+          "r_18um_60C_mohm": 64.4566,
+          "length_mm": 58.2001,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 28.646,
+          "r_35um_60C_mohm": 33.1491,
+          "r_18um_60C_mohm": 64.4566,
+          "length_mm": 58.2001,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "U2.2",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 29.8961,
+          "r_35um_60C_mohm": 34.5958,
+          "r_18um_60C_mohm": 67.2696,
+          "length_mm": 60.7401,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 29.8961,
+          "r_35um_60C_mohm": 34.5958,
+          "r_18um_60C_mohm": 67.2696,
+          "length_mm": 60.7401,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 29.8961,
+          "r_35um_60C_mohm": 34.5958,
+          "r_18um_60C_mohm": 67.2696,
+          "length_mm": 60.7401,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "U2.3",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 31.1995,
+          "r_35um_60C_mohm": 36.1041,
+          "r_18um_60C_mohm": 70.2024,
+          "length_mm": 63.3882,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 31.1995,
+          "r_35um_60C_mohm": 36.1041,
+          "r_18um_60C_mohm": 70.2024,
+          "length_mm": 63.3882,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 31.1995,
+          "r_35um_60C_mohm": 36.1041,
+          "r_18um_60C_mohm": 70.2024,
+          "length_mm": 63.3882,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "U2.8",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 68.5685,
+          "r_35um_60C_mohm": 79.3475,
+          "r_18um_60C_mohm": 154.2867,
+          "length_mm": 139.311,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 68.5685,
+          "r_35um_60C_mohm": 79.3475,
+          "r_18um_60C_mohm": 154.2867,
+          "length_mm": 139.311,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 68.5685,
+          "r_35um_60C_mohm": 79.3475,
+          "r_18um_60C_mohm": 154.2867,
+          "length_mm": 139.311,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "U3.12",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 64.4699,
+          "r_35um_60C_mohm": 74.6046,
+          "r_18um_60C_mohm": 145.0644,
+          "length_mm": 130.9838,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 64.4699,
+          "r_35um_60C_mohm": 74.6046,
+          "r_18um_60C_mohm": 145.0644,
+          "length_mm": 130.9838,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 64.4699,
+          "r_35um_60C_mohm": 74.6046,
+          "r_18um_60C_mohm": 145.0644,
+          "length_mm": 130.9838,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "U3.7",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 55.2487,
+          "r_35um_60C_mohm": 63.9338,
+          "r_18um_60C_mohm": 124.3157,
+          "length_mm": 112.2491,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 55.2487,
+          "r_35um_60C_mohm": 63.9338,
+          "r_18um_60C_mohm": 124.3157,
+          "length_mm": 112.2491,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        },
+        {
+          "r_35um_20C_mohm": 55.2487,
+          "r_35um_60C_mohm": 63.9338,
+          "r_18um_60C_mohm": 124.3157,
+          "length_mm": 112.2491,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 6
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "U3.9",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 59.5171,
+          "r_35um_60C_mohm": 68.8732,
+          "r_18um_60C_mohm": 133.9201,
+          "length_mm": 120.9212,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 59.5171,
+          "r_35um_60C_mohm": 68.8732,
+          "r_18um_60C_mohm": 133.9201,
+          "length_mm": 120.9212,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 59.5171,
+          "r_35um_60C_mohm": 68.8732,
+          "r_18um_60C_mohm": 133.9201,
+          "length_mm": 120.9212,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "U4.3",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 42.5419,
+          "r_35um_60C_mohm": 49.2295,
+          "r_18um_60C_mohm": 95.724,
+          "length_mm": 86.4326,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 42.5419,
+          "r_35um_60C_mohm": 49.2295,
+          "r_18um_60C_mohm": 95.724,
+          "length_mm": 86.4326,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 42.5419,
+          "r_35um_60C_mohm": 49.2295,
+          "r_18um_60C_mohm": 95.724,
+          "length_mm": 86.4326,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "src": "J3.2",
+      "dst": "U4.4",
+      "snap_mil": [
+        0.15,
+        0.7,
+        1.5
+      ],
+      "paths": [
+        {
+          "r_35um_20C_mohm": 41.2917,
+          "r_35um_60C_mohm": 47.7828,
+          "r_18um_60C_mohm": 92.9109,
+          "length_mm": 83.8926,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 41.2917,
+          "r_35um_60C_mohm": 47.7828,
+          "r_18um_60C_mohm": 92.9109,
+          "length_mm": 83.8926,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        },
+        {
+          "r_35um_20C_mohm": 41.2917,
+          "r_35um_60C_mohm": 47.7828,
+          "r_18um_60C_mohm": 92.9109,
+          "length_mm": 83.8926,
+          "min_width_mm": 1.0008,
+          "ideal_via_crossings": 0,
+          "ideal_pth_crossings": 8
+        }
+      ]
+    }
+  ],
+  "shared_selected_shortest_paths": [
+    {
+      "a": "C2.1",
+      "b": "J12.1",
+      "common_line_length_mm": 0,
+      "common_line_r_35um_60C_mohm": 0.0
+    },
+    {
+      "a": "C2.1",
+      "b": "J14.1",
+      "common_line_length_mm": 0,
+      "common_line_r_35um_60C_mohm": 0.0
+    },
+    {
+      "a": "C2.1",
+      "b": "J13.1",
+      "common_line_length_mm": 0,
+      "common_line_r_35um_60C_mohm": 0.0
+    },
+    {
+      "a": "C2.1",
+      "b": "U1.1",
+      "common_line_length_mm": 0,
+      "common_line_r_35um_60C_mohm": 0.0
+    },
+    {
+      "a": "C2.1",
+      "b": "U3.14",
+      "common_line_length_mm": 0,
+      "common_line_r_35um_60C_mohm": 0.0
+    },
+    {
+      "a": "C2.1",
+      "b": "U4.6",
+      "common_line_length_mm": 0,
+      "common_line_r_35um_60C_mohm": 0.0
+    },
+    {
+      "a": "C2.1",
+      "b": "J5.1",
+      "common_line_length_mm": 0,
+      "common_line_r_35um_60C_mohm": 0.0
+    },
+    {
+      "a": "C2.1",
+      "b": "J6.1",
+      "common_line_length_mm": 0,
+      "common_line_r_35um_60C_mohm": 0.0
+    },
+    {
+      "a": "J12.1",
+      "b": "J14.1",
+      "common_line_length_mm": 104.4234,
+      "common_line_r_35um_60C_mohm": 23.7138
+    },
+    {
+      "a": "J12.1",
+      "b": "J13.1",
+      "common_line_length_mm": 44.0319,
+      "common_line_r_35um_60C_mohm": 9.9993
+    },
+    {
+      "a": "J12.1",
+      "b": "U1.1",
+      "common_line_length_mm": 31.9039,
+      "common_line_r_35um_60C_mohm": 7.2451
+    },
+    {
+      "a": "J12.1",
+      "b": "U3.14",
+      "common_line_length_mm": 72.3935,
+      "common_line_r_35um_60C_mohm": 16.4401
+    },
+    {
+      "a": "J12.1",
+      "b": "U4.6",
+      "common_line_length_mm": 38.005,
+      "common_line_r_35um_60C_mohm": 8.6307
+    },
+    {
+      "a": "J12.1",
+      "b": "J5.1",
+      "common_line_length_mm": 72.3935,
+      "common_line_r_35um_60C_mohm": 16.4401
+    },
+    {
+      "a": "J12.1",
+      "b": "J6.1",
+      "common_line_length_mm": 72.3935,
+      "common_line_r_35um_60C_mohm": 16.4401
+    },
+    {
+      "a": "J14.1",
+      "b": "U1.1",
+      "common_line_length_mm": 31.9039,
+      "common_line_r_35um_60C_mohm": 7.2451
+    },
+    {
+      "a": "J14.1",
+      "b": "U3.14",
+      "common_line_length_mm": 72.3935,
+      "common_line_r_35um_60C_mohm": 16.4401
+    },
+    {
+      "a": "J14.1",
+      "b": "U4.6",
+      "common_line_length_mm": 38.005,
+      "common_line_r_35um_60C_mohm": 8.6307
+    },
+    {
+      "a": "J14.1",
+      "b": "J5.1",
+      "common_line_length_mm": 72.3935,
+      "common_line_r_35um_60C_mohm": 16.4401
+    },
+    {
+      "a": "J14.1",
+      "b": "J6.1",
+      "common_line_length_mm": 72.3935,
+      "common_line_r_35um_60C_mohm": 16.4401
+    },
+    {
+      "a": "J13.1",
+      "b": "J14.1",
+      "common_line_length_mm": 44.0319,
+      "common_line_r_35um_60C_mohm": 9.9993
+    },
+    {
+      "a": "J13.1",
+      "b": "U1.1",
+      "common_line_length_mm": 31.9039,
+      "common_line_r_35um_60C_mohm": 7.2451
+    },
+    {
+      "a": "J13.1",
+      "b": "U3.14",
+      "common_line_length_mm": 44.0319,
+      "common_line_r_35um_60C_mohm": 9.9993
+    },
+    {
+      "a": "J13.1",
+      "b": "U4.6",
+      "common_line_length_mm": 38.005,
+      "common_line_r_35um_60C_mohm": 8.6307
+    },
+    {
+      "a": "J13.1",
+      "b": "J5.1",
+      "common_line_length_mm": 44.0319,
+      "common_line_r_35um_60C_mohm": 9.9993
+    },
+    {
+      "a": "J13.1",
+      "b": "J6.1",
+      "common_line_length_mm": 44.0319,
+      "common_line_r_35um_60C_mohm": 9.9993
+    },
+    {
+      "a": "U1.1",
+      "b": "U3.14",
+      "common_line_length_mm": 31.9039,
+      "common_line_r_35um_60C_mohm": 7.2451
+    },
+    {
+      "a": "U1.1",
+      "b": "U4.6",
+      "common_line_length_mm": 31.9039,
+      "common_line_r_35um_60C_mohm": 7.2451
+    },
+    {
+      "a": "U3.14",
+      "b": "U4.6",
+      "common_line_length_mm": 38.005,
+      "common_line_r_35um_60C_mohm": 8.6307
+    },
+    {
+      "a": "J5.1",
+      "b": "U1.1",
+      "common_line_length_mm": 31.9039,
+      "common_line_r_35um_60C_mohm": 7.2451
+    },
+    {
+      "a": "J5.1",
+      "b": "U3.14",
+      "common_line_length_mm": 80.0003,
+      "common_line_r_35um_60C_mohm": 18.1675
+    },
+    {
+      "a": "J5.1",
+      "b": "U4.6",
+      "common_line_length_mm": 38.005,
+      "common_line_r_35um_60C_mohm": 8.6307
+    },
+    {
+      "a": "J5.1",
+      "b": "J6.1",
+      "common_line_length_mm": 133.4616,
+      "common_line_r_35um_60C_mohm": 30.3082
+    },
+    {
+      "a": "J6.1",
+      "b": "U1.1",
+      "common_line_length_mm": 31.9039,
+      "common_line_r_35um_60C_mohm": 7.2451
+    },
+    {
+      "a": "J6.1",
+      "b": "U3.14",
+      "common_line_length_mm": 80.0003,
+      "common_line_r_35um_60C_mohm": 18.1675
+    },
+    {
+      "a": "J6.1",
+      "b": "U4.6",
+      "common_line_length_mm": 38.005,
+      "common_line_r_35um_60C_mohm": 8.6307
+    }
+  ],
+  "illustrative_loads_A": {
+    "J12.1": 1.1,
+    "J14.1": 0.3,
+    "U1.1": 0.17,
+    "J5.1": 0.15,
+    "U3.14": 0.025,
+    "U4.6": 0.025
+  },
+  "illustrative_branch_voltage": {
+    "J12.1": {
+      "5V_route_drop_35um_60C_mV": 38.9603,
+      "positive_path_rail_at_J3_4p75V_V": 4.490432,
+      "remaining_to_4p5_positive_only_mV": -9.5676
+    },
+    "J14.1": {
+      "5V_route_drop_35um_60C_mV": 37.8128,
+      "positive_path_rail_at_J3_4p75V_V": 4.49158,
+      "remaining_to_4p5_positive_only_mV": -8.4201
+    },
+    "U1.1": {
+      "5V_route_drop_35um_60C_mV": 14.1096,
+      "positive_path_rail_at_J3_4p75V_V": 4.515283,
+      "remaining_to_4p5_positive_only_mV": 15.2831
+    },
+    "J5.1": {
+      "5V_route_drop_35um_60C_mV": 29.7021,
+      "positive_path_rail_at_J3_4p75V_V": 4.499691,
+      "remaining_to_4p5_positive_only_mV": -0.3094
+    },
+    "U3.14": {
+      "5V_route_drop_35um_60C_mV": 27.6429,
+      "positive_path_rail_at_J3_4p75V_V": 4.50175,
+      "remaining_to_4p5_positive_only_mV": 1.7498
+    },
+    "U4.6": {
+      "5V_route_drop_35um_60C_mV": 15.235,
+      "positive_path_rail_at_J3_4p75V_V": 4.514158,
+      "remaining_to_4p5_positive_only_mV": 14.1577
+    }
+  }
+}
