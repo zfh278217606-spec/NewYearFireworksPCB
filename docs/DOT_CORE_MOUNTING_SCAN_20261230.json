@@ -1,0 +1,152 @@
+{
+  "grid_step_mm": 0.5,
+  "grid_points": 26825,
+  "passing_count": 0,
+  "corner_screen": [
+    {
+      "name": "LL",
+      "xy": [
+        7.5,
+        4
+      ],
+      "min_dist": 0,
+      "edge": 4,
+      "copper": 0.108,
+      "body": 0,
+      "passing": 0
+    },
+    {
+      "name": "LR",
+      "xy": [
+        65.5,
+        10.5
+      ],
+      "min_dist": 1,
+      "edge": 6.5,
+      "copper": 1.042,
+      "body": 1,
+      "passing": 0
+    },
+    {
+      "name": "UL",
+      "xy": [
+        4,
+        88
+      ],
+      "min_dist": 1.581,
+      "edge": 4,
+      "copper": 3.764,
+      "body": 1.581,
+      "passing": 0
+    },
+    {
+      "name": "UR",
+      "xy": [
+        68,
+        85.5
+      ],
+      "min_dist": 2.5,
+      "edge": 4,
+      "copper": 2.603,
+      "body": 2.5,
+      "passing": 0
+    }
+  ],
+  "peripheral_screen": [
+    {
+      "name": "left",
+      "xy": [
+        3.5,
+        89
+      ],
+      "min_dist": 2.5,
+      "edge": 3,
+      "copper": 4.665,
+      "body": 2.5,
+      "passing": 0
+    },
+    {
+      "name": "right",
+      "xy": [
+        68.5,
+        86
+      ],
+      "min_dist": 3,
+      "edge": 3.5,
+      "copper": 3.31,
+      "body": 3,
+      "passing": 0
+    },
+    {
+      "name": "bottom",
+      "xy": [
+        70.5,
+        3.5
+      ],
+      "min_dist": 1.5,
+      "edge": 1.5,
+      "copper": 2.987,
+      "body": 1.5,
+      "passing": 0
+    },
+    {
+      "name": "top",
+      "xy": [
+        69,
+        85.5
+      ],
+      "min_dist": 3,
+      "edge": 3,
+      "copper": 3.31,
+      "body": 3.5,
+      "passing": 0
+    },
+    {
+      "name": "all",
+      "xy": [
+        69,
+        85.5
+      ],
+      "min_dist": 3,
+      "edge": 3,
+      "copper": 3.31,
+      "body": 3.5,
+      "passing": 0
+    }
+  ],
+  "core_module_nominal_bbox": [
+    25.5,
+    39,
+    46.5,
+    90
+  ],
+  "source_sha256": "a463060dd48e847dc767b1d8e108f0702252f338eb7548b52893123a445945a6",
+  "clip_left": {
+    "count": 87,
+    "best": [
+      88,
+      1.5
+    ]
+  },
+  "clip_right": {
+    "count": 20,
+    "best": [
+      88,
+      3.311
+    ]
+  },
+  "clip_bottom": {
+    "count": 17,
+    "best": [
+      64,
+      1
+    ]
+  },
+  "clip_top": {
+    "count": 29,
+    "best": [
+      4,
+      3
+    ]
+  }
+}
